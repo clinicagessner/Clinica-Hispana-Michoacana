@@ -7,7 +7,7 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-11-28; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 89 de 106 URLs del sitemap indexadas · 17 sin indexar (11 rastreada sin indexar · 2 descubierta sin indexar · 2 desconocida · 2 sin datos).
+**Estado (actualizado 2026-11-29; URL Inspection API, datos ANTIGUOS del 2026-11-23: antiguos (2026-11-23): --sin-fetch):** 89 de 106 URLs del sitemap indexadas · 17 sin indexar (11 rastreada sin indexar · 2 descubierta sin indexar · 2 desconocida · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 11 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
@@ -18,17 +18,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/farmacia  — cambiada 2026-11-27
 
-## Tanda 59 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026
-- [ ] https://www.clinicamedicamichoacana.com/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
-- [ ] https://www.clinicamedicamichoacana.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-27
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-27
-- [ ] https://www.clinicamedicamichoacana.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-27
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-27
-- [ ] https://www.clinicamedicamichoacana.com/  — cambiada 2026-11-27
-- [ ] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-11-27
-- [ ] https://www.clinicamedicamichoacana.com/blog/sangre-en-la-orina-hombre-causas-urgencia  — cambiada 2026-11-27 (post del blog semanal)
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/sangre-en-la-orina-hombre-causas-urgencia  — cambiada 2026-11-27 (post del blog semanal)
+## Tanda 59 — cambios del 2026-11-27 (aviso I-693 pausado)  📨 ENVIADA 28/11/2026  ✅ PEDIDA 29/11/2026
+
+- [x] https://www.clinicamedicamichoacana.com/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/en/services/examenes-inmigracion  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/en/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/blog/sangre-en-la-orina-hombre-causas-urgencia  — cambiada 2026-11-27 (post del blog semanal)
+- [x] https://www.clinicamedicamichoacana.com/en/blog/sangre-en-la-orina-hombre-causas-urgencia  — cambiada 2026-11-27 (post del blog semanal)
 
 ## Tanda 60
 

@@ -11,6 +11,9 @@ keywords:
   - "clinical lab pasadena"
   - "blood test pasadena"
   - "lab near me pasadena"
+services:
+  - "examenes-sangre"
+  - "general-sangre-vitamina-b12"
 ---
 
 A blood test is the cheapest way to catch a problem before it gives you symptoms. Diabetes, high cholesterol and anemia build up quietly for years: they show up in lab work long before you feel unwell. This guide explains what each test measures, when you need to fast and what to ask when you get your results.

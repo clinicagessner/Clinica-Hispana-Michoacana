@@ -11,6 +11,9 @@ keywords:
   - "laboratorio clínico pasadena"
   - "análisis de sangre pasadena"
   - "laboratorio cerca de mí pasadena"
+services:
+  - "examenes-sangre"
+  - "general-sangre-vitamina-b12"
 ---
 
 Un análisis de sangre es la forma más barata de enterarte de un problema antes de que te dé síntomas. La diabetes, el colesterol alto y la anemia avanzan durante años en silencio: se ven en el laboratorio mucho antes de que te sientas mal. En esta guía te explicamos qué mide cada estudio, cuándo hay que ayunar y qué preguntar cuando te entreguen los resultados.

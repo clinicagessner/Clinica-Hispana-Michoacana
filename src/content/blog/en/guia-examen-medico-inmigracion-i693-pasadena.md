@@ -12,6 +12,8 @@ keywords:
   - "immigration medical exam pasadena"
   - "i-693 exam pasadena"
   - "civil surgeon pasadena"
+services:
+  - "examenes-inmigracion"
 ---
 
 The Form I-693 medical exam is one of the most nerve-wracking steps of adjustment of status, almost always because nobody explains it. It is not an exam you pass or fail: it is a public health report. This guide covers what they check, which vaccines USCIS requires, how long it takes and the mistakes that force people to come back.

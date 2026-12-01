@@ -11,6 +11,8 @@ keywords:
   - "médico autorizado uscis pasadena"
   - "civil surgeon pasadena español"
   - "doctor de inmigración pasadena"
+services:
+  - "examenes-inmigracion"
 ---
 
 Si estás ajustando tu estatus dentro de Estados Unidos, en algún momento vas a leer la palabra *civil surgeon*. Es el único tipo de médico que puede firmar tu examen de inmigración, y elegir mal significa pagar dos veces. Aquí te explicamos qué es, qué hace y cómo llegar preparado a la cita.

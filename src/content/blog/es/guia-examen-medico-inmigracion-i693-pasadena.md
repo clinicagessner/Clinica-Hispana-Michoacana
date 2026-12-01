@@ -11,6 +11,8 @@ keywords:
   - "examen de inmigración pasadena"
   - "examen i-693 pasadena"
   - "civil surgeon pasadena español"
+services:
+  - "examenes-inmigracion"
 ---
 
 El examen médico del Formulario I-693 es uno de los pasos que más nervios provoca del ajuste de estatus, casi siempre por desconocimiento. No es un examen que se apruebe o se repruebe: es un reporte de salud pública. Esta guía explica qué revisan, qué vacunas pide USCIS, cuánto tarda y los errores que hacen repetir la visita.

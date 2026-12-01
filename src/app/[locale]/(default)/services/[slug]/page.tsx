@@ -38,6 +38,8 @@ import { cn } from "@/lib/utils";
 import { routing } from "@/i18n/routing";
 import type { Locale } from "@/types";
 import { AvisoPausaI693 } from "@/components/ui/aviso-pausa";
+import { BlogCard } from "@/components/blog/blog-card";
+import { getPostsForService } from "@/lib/blog";
 import { I693_SERVICE_SLUGS } from "@/lib/pausas";
 
 export function generateStaticParams() {
@@ -99,6 +101,8 @@ export default async function ServiceDetailPage({
       categoryLabel: getCategoryLabel(rl.category, loc),
     };
   });
+
+  const relatedPosts = getPostsForService(slug, loc);
 
   const url = absoluteUrl(`/services/${slug}`, loc);
 
@@ -306,6 +310,21 @@ export default async function ServiceDetailPage({
           </aside>
         </div>
       </section>
+
+      {relatedPosts.length > 0 && (
+        <section className="bg-white py-16 lg:py-20">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 className="font-heading text-3xl font-black tracking-tight text-ink">
+              {t("relatedPostsTitle")}
+            </h2>
+            <div className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {relatedPosts.map((p) => (
+                <BlogCard key={p.slug} post={p} className="h-full" />
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Relacionados */}
       <section className="bg-sand-bg py-16 lg:py-20">

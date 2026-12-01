@@ -11,6 +11,8 @@ keywords:
   - "uscis authorized doctor pasadena"
   - "civil surgeon pasadena spanish"
   - "immigration doctor pasadena"
+services:
+  - "examenes-inmigracion"
 ---
 
 If you are adjusting status inside the United States, sooner or later you will read the words *civil surgeon*. That is the only kind of doctor who can sign your immigration medical exam, and picking the wrong one means paying twice. Here is what a civil surgeon is, what they do and how to show up prepared.

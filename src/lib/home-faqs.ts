@@ -37,10 +37,10 @@ export const HOME_FAQS: ServiceFaq[] = [
   {
     question: "¿Qué servicios ofrecen?",
     answer:
-      "Medicina familiar, exámenes de inmigración I-693, laboratorio y análisis de sangre, ultrasonido, ginecología, examen DOT, control de diabetes e hipertensión y mucho más.",
+      "Medicina familiar, exámenes de inmigración I-693 (temporalmente pausado hasta nuevo aviso), laboratorio y análisis de sangre, ultrasonido, ginecología, examen DOT, control de diabetes e hipertensión y mucho más.",
     questionEn: "What services do you offer?",
     answerEn:
-      "Family medicine, I-693 immigration exams, lab work and blood tests, ultrasound, gynecology, DOT exams, diabetes and hypertension management and much more.",
+      "Family medicine, I-693 immigration exams (temporarily paused until further notice), lab work and blood tests, ultrasound, gynecology, DOT exams, diabetes and hypertension management and much more.",
   },
   {
     question: "¿Puedo tener a mi médico primario en esta clínica?",
@@ -49,6 +49,14 @@ export const HOME_FAQS: ServiceFaq[] = [
     questionEn: "Can I have my primary care doctor at this clinic?",
     answerEn:
       "Yes. We offer primary care and family medicine: general checkups, diabetes and hypertension management, blood tests and ongoing follow-up for the whole family.",
+  },
+  {
+    question: "¿Atienden a niños y adolescentes?",
+    answer:
+      "Sí. Como clínica familiar en Spencer Hwy atendemos a niños y adolescentes sin cita y sin seguro: consulta por fiebre, tos, alergias o dolor de garganta (con prueba rápida de estreptococo), el examen físico escolar y deportivo, y las vacunas de influenza y toxoide tetánico desde la edad indicada para cada una. Trae el formulario de la escuela o de la liga y la cartilla de vacunas.",
+    questionEn: "Do you see children and teens?",
+    answerEn:
+      "Yes. As a family clinic on Spencer Hwy, we see children and teens with no appointment and no insurance needed: visits for fever, cough, allergies or a sore throat (with a rapid strep test), school and sports physicals, and flu and tetanus toxoid vaccines from the age indicated for each one. Bring the school or league form and the vaccination record.",
   },
   {
     question: "¿Hay una clínica hispana cerca de mí en Pasadena o Houston?",

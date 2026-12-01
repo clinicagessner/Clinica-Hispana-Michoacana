@@ -96,7 +96,7 @@ export const SERVICE_META_TITLES: Record<string, Record<Locale, string>> = {
   "examen-alcohol-drogas": { es: "Examen de Alcohol y Drogas en Pasadena, TX", en: "Alcohol & Drug Testing in Pasadena, TX" },
   "electrocardiograma": { es: "Electrocardiograma (EKG) en Pasadena, TX", en: "Electrocardiogram (EKG) in Pasadena, TX" },
   "ultrasonido": { es: "Ultrasonido y Ecografía en Pasadena, TX", en: "Ultrasound & Sonography in Pasadena, TX" },
-  "examen-dot": { es: "Examen Físico DOT para CDL en Pasadena, TX", en: "DOT Physical Exam for CDL in Pasadena, TX" },
+  "examen-dot": { es: "Examen Físico DOT (DOT Physical) para CDL en Pasadena, TX", en: "DOT Physical Exam Near You in Pasadena, TX (CDL)" },
   "examenes-inmigracion": { es: "Examen Médico de Inmigración I-693 en Pasadena, TX", en: "I-693 Immigration Medical Exam in Pasadena, TX" },
   "vacunas": { es: "Vacunas de Influenza y Tétano en Pasadena, TX", en: "Flu & Tetanus (Tdap) Vaccines in Pasadena, TX" },
   "sueros-vitaminados": { es: "Suero de Vitamina B12 (Terapia IV) en Pasadena, TX", en: "Vitamin B12 IV Therapy in Pasadena, TX" },

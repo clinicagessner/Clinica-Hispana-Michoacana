@@ -2246,9 +2246,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "DOT physical exam for commercial drivers (CDL), in Spanish and walk-in.",
     description:
-      "Examen físico DOT en Pasadena, TX para licencia CDL, en español y sin cita. Con precios accesibles.",
+      "DOT physical cerca de ti en Spencer Hwy, Pasadena, TX: examen físico DOT para tu licencia CDL, en español o en inglés y sin cita. Con precios accesibles.",
     descriptionEn:
-      "DOT physical exam in Pasadena, TX for CDL license, in Spanish and walk-in. With affordable pricing.",
+      "Looking for a DOT physical near you? Walk-in DOT physical exam on Spencer Hwy in Pasadena, TX for your CDL license, in English or Spanish. Affordable pricing.",
     keywords: [
       "examen dot pasadena",
       "examen fisico dot pasadena español",

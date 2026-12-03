@@ -7,14 +7,14 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-02; URL Inspection API, datos ANTIGUOS del 2026-12-01: antiguos (2026-12-01): --sin-fetch):** 91 de 106 URLs del sitemap indexadas · 15 sin indexar (11 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar).
+**Estado (actualizado 2026-12-03; URL Inspection API, datos ANTIGUOS del 2026-12-01: antiguos (2026-12-01): --sin-fetch):** 91 de 106 URLs del sitemap indexadas · 15 sin indexar (11 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 10 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 11 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 62 — cambios del 2026-12-01 (análisis diario: FAQ de niños y adolescentes e I-693 pausado en la FAQ de servicios (home, /services, /blog); título y meta del examen DOT; farmacia en inglés de la tanda 58, que se absorbe)  📨 ENVIADA 02/12/2026
+## Tanda 62 — cambios del 2026-12-01 (análisis diario: FAQ de niños y adolescentes e I-693 pausado en la FAQ de servicios (home, /services, /blog); título y meta del examen DOT; farmacia en inglés de la tanda 58, que se absorbe)  📨 ENVIADA 03/12/2026
 
 - [ ] https://www.clinicamedicamichoacana.com/services/examen-dot  — cambiada 2026-12-01
 - [ ] https://www.clinicamedicamichoacana.com/en/services/examen-dot  — cambiada 2026-12-01

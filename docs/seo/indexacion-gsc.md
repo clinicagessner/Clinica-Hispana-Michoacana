@@ -14,17 +14,17 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 62 — cambios del 2026-12-01 (análisis diario: FAQ de niños y adolescentes e I-693 pausado en la FAQ de servicios (home, /services, /blog); título y meta del examen DOT; farmacia en inglés de la tanda 58, que se absorbe)  📨 ENVIADA 03/12/2026
+## Tanda 62 — cambios del 2026-12-01 (análisis diario: FAQ de niños y adolescentes e I-693 pausado en la FAQ de servicios (home, /services, /blog); título y meta del examen DOT; farmacia en inglés de la tanda 58, que se absorbe)  📨 ENVIADA 03/12/2026  ✅ PEDIDA 03/12/2026
 
-- [ ] https://www.clinicamedicamichoacana.com/services/examen-dot  — cambiada 2026-12-01
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-dot  — cambiada 2026-12-01
-- [ ] https://www.clinicamedicamichoacana.com/  — cambiada 2026-12-01
-- [ ] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-12-01
-- [ ] https://www.clinicamedicamichoacana.com/services  — cambiada 2026-12-01
-- [ ] https://www.clinicamedicamichoacana.com/en/services  — cambiada 2026-12-01
-- [ ] https://www.clinicamedicamichoacana.com/blog  — cambiada 2026-12-01
-- [ ] https://www.clinicamedicamichoacana.com/en/blog  — cambiada 2026-12-01
-- [ ] https://www.clinicamedicamichoacana.com/en/services/farmacia  — cambiada 2026-11-27
+- [x] https://www.clinicamedicamichoacana.com/services/examen-dot  — cambiada 2026-12-01
+- [x] https://www.clinicamedicamichoacana.com/en/services/examen-dot  — cambiada 2026-12-01
+- [x] https://www.clinicamedicamichoacana.com/  — cambiada 2026-12-01
+- [x] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-12-01
+- [x] https://www.clinicamedicamichoacana.com/services  — cambiada 2026-12-01
+- [x] https://www.clinicamedicamichoacana.com/en/services  — cambiada 2026-12-01
+- [x] https://www.clinicamedicamichoacana.com/blog  — cambiada 2026-12-01
+- [x] https://www.clinicamedicamichoacana.com/en/blog  — cambiada 2026-12-01
+- [x] https://www.clinicamedicamichoacana.com/en/services/farmacia  — cambiada 2026-11-27
 
 ## Tanda 63
 

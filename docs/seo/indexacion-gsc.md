@@ -14,6 +14,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
+## Tanda 66 — cambios del 2026-12-04 (post del blog semanal)  📨 ENVIADA 04/12/2026
+
+- [ ] https://www.clinicamedicamichoacana.com/blog/pies-diabetes-revision-diaria-cuando-consultar  — cambiada 2026-12-04 (post del blog semanal)
+- [ ] https://www.clinicamedicamichoacana.com/en/blog/pies-diabetes-revision-diaria-cuando-consultar  — cambiada 2026-12-04 (post del blog semanal)
+
 ## Tanda 63
 
 - [ ] https://www.clinicamedicamichoacana.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-01 · rastreada 2026-10-12 · indexada · pedida 2026-09-22 · 74 impr.

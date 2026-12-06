@@ -7,14 +7,14 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-05; URL Inspection API, datos ANTIGUOS del 2026-12-01: antiguos (2026-12-01): --sin-fetch):** 91 de 108 URLs del sitemap indexadas · 17 sin indexar (11 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-06; URL Inspection API, datos ANTIGUOS del 2026-12-01: antiguos (2026-12-01): --sin-fetch):** 91 de 108 URLs del sitemap indexadas · 17 sin indexar (11 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 11 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 67  📨 ENVIADA 05/12/2026
+## Tanda 67  📨 ENVIADA 06/12/2026
 
 - [ ] https://www.clinicamedicamichoacana.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-01 · rastreada 2026-10-12 · indexada · pedida 2026-09-22 · 74 impr.
 - [ ] https://www.clinicamedicamichoacana.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 44 impr.

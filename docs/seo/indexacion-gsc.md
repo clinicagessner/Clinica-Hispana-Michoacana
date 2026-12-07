@@ -14,14 +14,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-08).
 <!-- /tandas:auto -->
 
-## Tanda 67  📨 ENVIADA 06/12/2026
+## Tanda 67  📨 ENVIADA 06/12/2026  ✅ PEDIDA 06/12/2026
 
-- [ ] https://www.clinicamedicamichoacana.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-01 · rastreada 2026-10-12 · indexada · pedida 2026-09-22 · 74 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 44 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 63 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 16 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-01 · rastreada 2026-09-22 · indexada · 1 impr.
+- [x] https://www.clinicamedicamichoacana.com/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-01 · rastreada 2026-10-12 · indexada · pedida 2026-09-22 · 74 impr.
+- [x] https://www.clinicamedicamichoacana.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 44 impr.
+- [x] https://www.clinicamedicamichoacana.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 0 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 63 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 16 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-01 · rastreada 2026-09-22 · indexada · 1 impr.
 
 ## Tanda 68
 

@@ -2,7 +2,7 @@
 
 import { useEffect, useRef } from "react";
 import Image from "next/image";
-import { CheckCircle2, Navigation, Phone, X } from "lucide-react";
+import { CheckCircle2, Navigation, Phone, X, MessageCircle } from "lucide-react";
 import { ScrollLink } from "@/components/shared/scroll-link";
 import { ctaButton } from "@/lib/button-styles";
 import { cn } from "@/lib/utils";
@@ -151,6 +151,18 @@ export function PromotionDialog({
 
           {/* 3 CTAs */}
           <div className="mt-6 flex flex-col gap-2">
+            {promo.whatsapp && (
+              <a
+                href={promo.whatsapp.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`${promo.whatsapp.label} — ${promo.title}`}
+                className={cn(ctaButton({ variant: "red", size: "sm" }), "w-full bg-[#1A7F45] hover:bg-[#156B3A] focus-visible:ring-[#1A7F45]")}
+              >
+                <MessageCircle className="h-5 w-5" aria-hidden="true" />
+                {promo.whatsapp.label}
+              </a>
+            )}
             <a
               href={`tel:${contact.phone}`}
               aria-label={`${labels.ctaCall} — ${promo.title}`}

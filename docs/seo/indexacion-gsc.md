@@ -7,95 +7,40 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-11; URL Inspection API, datos ANTIGUOS del 2026-09-21: antiguos (2026-09-21): --sin-fetch):** 43 de 108 URLs del sitemap indexadas · 65 sin indexar (63 sin datos · 1 descubierta sin indexar · 1 rastreada sin indexar).
+**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 92 de 110 URLs del sitemap indexadas · 18 sin indexar (12 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar · 2 sin datos).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 14 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 39 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-12 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-12).
 <!-- /tandas:auto -->
 
-## Tanda 77 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 11/12/2026
+## Tanda 77 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026
 
 - [ ] https://www.clinicamedicamichoacana.com/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
 
-## Tanda 70 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+## Tanda 78
 
-- [x] https://www.clinicamedicamichoacana.com/  — cambiada 2026-12-11
-- [x] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-12-11
-- [x] https://www.clinicamedicamichoacana.com/promociones  — cambiada 2026-12-11
-- [x] https://www.clinicamedicamichoacana.com/en/promociones  — cambiada 2026-12-11
+- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-tuberculosis  — cambiada 2026-09-23 · rastreada 2026-08-03 · indexada · 4 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-09-23 · rastreada 2026-09-17 · indexada · 2 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/curacion-heridas  — cambiada 2026-09-23 · rastreada 2026-06-23 · rastreada sin indexar · 0 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/unas-encarnadas  — cambiada 2026-09-23 · descubierta sin indexar · 0 impr.
+- [ ] https://www.clinicamedicamichoacana.com/services/sueros-vitaminados  — cambiada 2026-11-03 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-03 · 8 impr.
+- [ ] https://www.clinicamedicamichoacana.com/services/suturas-heridas  — cambiada 2026-09-23 · desconocida · pedida 2026-09-27 · 7 impr.
+- [ ] https://www.clinicamedicamichoacana.com/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-10-25 · 5 impr.
+- [ ] https://www.clinicamedicamichoacana.com/services/drenaje-abscesos  — cambiada 2026-09-23 · rastreada 2026-06-24 · rastreada sin indexar · pedida 2026-09-27 · 4 impr.
+- [ ] https://www.clinicamedicamichoacana.com/services/infecciones-urinarias  — cambiada 2026-11-03 · rastreada 2026-06-28 · rastreada sin indexar · pedida 2026-11-14 · 1 impr.
+- [ ] https://www.clinicamedicamichoacana.com/services/electrocardiograma  — cambiada 2026-11-24 · desconocida · pedida 2026-11-24 · 0 impr.
 
-## Tanda 71
+## Tanda 79
 
-- [ ] https://www.clinicamedicamichoacana.com/services/condiciones-cronicas  — cambiada 2026-10-11 · rastreada 2026-09-17 · indexada · pedida 2026-09-25 · 23 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-09-22 · rastreada 2026-06-23 · indexada · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/senales-alarma-respiratorias-urgencias-clinica-casa  — cambiada 2026-10-09 · sin datos de inspección · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/cirugias-menores  — cambiada 2026-09-22 · rastreada 2026-08-24 · indexada · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/bienvenidos-clinica-hispana-nueva-salud  — cambiada 2026-09-22 · sin datos de inspección · 47 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-strep  — cambiada 2026-09-22 · sin datos de inspección · 7 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-alcohol-drogas  — cambiada 2026-09-22 · sin datos de inspección · 5 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-09-22 · sin datos de inspección · 4 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-tuberculosis  — cambiada 2026-09-22 · sin datos de inspección · 3 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/tiroides  — cambiada 2026-09-22 · sin datos de inspección · 1 impr.
-
-## Tanda 72
-
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/senales-alarma-respiratorias-urgencias-clinica-casa  — cambiada 2026-10-09 · sin datos de inspección · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/curacion-heridas  — cambiada 2026-09-22 · sin datos de inspección · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/suturas-heridas  — cambiada 2026-09-22 · sin datos de inspección · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/unas-encarnadas  — cambiada 2026-09-22 · sin datos de inspección · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/chequeos-mujer-por-edad-20-30-40-50  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/consulta-ninos-sin-seguro-que-preguntar  — cambiada 2026-11-06 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/dermatitis-contacto-cremas-detergentes-quimicos  — cambiada 2026-11-13 · sin datos de inspección · pedida 2026-11-14 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/infeccion-vejiga-o-rinon-senales-infeccion-subio  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-25 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/revisar-el-corazon-sin-seguro-que-pedir  — cambiada 2026-10-30 · sin datos de inspección · pedida 2026-10-31 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/blog/ultrasonido-sin-seguro-que-preguntar-antes  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
-
-## Tanda 73
-
-- [ ] https://www.clinicamedicamichoacana.com/blog/vitamina-b12-pasadena-beneficios-inyecciones  — cambiada 2026-11-02 · rastreada 2026-09-17 · rastreada sin indexar · pedida 2026-11-03 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-fisico-escolar  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-13 · 38 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/drenaje-abscesos  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-05 · 29 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/walk-in  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-06 · 26 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-06 · 17 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examenes-sangre  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-06 · 13 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/salud-mujer-pasadena-servicios-ginecologia  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 12 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 12 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/salud-hombre  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 11 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/vitamina-b12-pasadena-beneficios-inyecciones  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-03 · 8 impr.
-
-## Tanda 74
-
-- [ ] https://www.clinicamedicamichoacana.com/en/services/ginecologia  — cambiada 2026-11-14 · sin datos de inspección · pedida 2026-11-14 · 7 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-11 · 6 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/vacunas  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-11 · 6 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-26 · 5 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-embarazo  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-25 · 5 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/ginecologos-hispanos-pasadena-hablan-espanol  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 4 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-11 · 4 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-heces  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-11 · 4 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/condiciones-cronicas  — cambiada 2026-10-11 · sin datos de inspección · pedida 2026-11-14 · 3 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/extraccion-implantes  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-11-14 · 3 impr.
-
-## Tanda 75
-
-- [ ] https://www.clinicamedicamichoacana.com/en/services/infecciones-urinarias  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-14 · 2 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/ultrasonido  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 2 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/cirugias-menores  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-11 · 1 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/electrocardiograma  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-24 · 1 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/chequeos-mujer-por-edad-20-30-40-50  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/consulta-ninos-sin-seguro-que-preguntar  — cambiada 2026-11-06 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/dermatitis-contacto-cremas-detergentes-quimicos  — cambiada 2026-11-13 · sin datos de inspección · pedida 2026-11-14 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/infeccion-vejiga-o-rinon-senales-infeccion-subio  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/revisar-el-corazon-sin-seguro-que-pedir  — cambiada 2026-10-30 · sin datos de inspección · pedida 2026-10-31 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-10-28 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
-
-## Tanda 76
-
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/ultrasonido-sin-seguro-que-preguntar-antes  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-26 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/anticonceptivos  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/sueros-vitaminados  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-03 · 0 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/vacunas  — cambiada 2026-09-23 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-10-11 · 6 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-09-23 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-10-06 · 4 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/infecciones-urinarias  — cambiada 2026-11-03 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-14 · 3 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/drenaje-abscesos  — cambiada 2026-09-23 · rastreada 2026-07-27 · rastreada sin indexar · pedida 2026-10-05 · 2 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-11-24 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-24 · 1 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/extraccion-implantes  — cambiada 2026-10-23 · rastreada 2026-06-27 · rastreada sin indexar · pedida 2026-11-14 · 1 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-10-26 · 0 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)
 
@@ -389,3 +334,10 @@ Bing no necesita esto: se le avisa con IndexNow, que ya está operativo.
 - [x] https://www.clinicamedicamichoacana.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 63 impr.
 - [x] https://www.clinicamedicamichoacana.com/en/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-01 · rastreada 2026-11-29 · indexada · pedida 2026-11-28 · 16 impr.
 - [x] https://www.clinicamedicamichoacana.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-01 · rastreada 2026-09-22 · indexada · 1 impr.
+
+## Tanda 70 — cambios del 2026-12-11 (promo chequeos en familia)  📨 ENVIADA 11/12/2026  ✅ PEDIDA 11/12/2026
+
+- [x] https://www.clinicamedicamichoacana.com/  — cambiada 2026-12-11
+- [x] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-12-11
+- [x] https://www.clinicamedicamichoacana.com/promociones  — cambiada 2026-12-11
+- [x] https://www.clinicamedicamichoacana.com/en/promociones  — cambiada 2026-12-11

@@ -7,16 +7,12 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-12; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 92 de 110 URLs del sitemap indexadas · 18 sin indexar (12 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-13; URL Inspection API, datos ANTIGUOS del 2026-12-07: antiguos (2026-12-07): --sin-fetch):** 92 de 110 URLs del sitemap indexadas · 18 sin indexar (12 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
+2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2026-12-26).
 <!-- /tandas:auto -->
-
-## Tanda 77 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
-
-- [x] https://www.clinicamedicamichoacana.com/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
-- [x] https://www.clinicamedicamichoacana.com/en/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
 
 ## Tanda 78
 
@@ -341,3 +337,8 @@ Bing no necesita esto: se le avisa con IndexNow, que ya está operativo.
 - [x] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-12-11
 - [x] https://www.clinicamedicamichoacana.com/promociones  — cambiada 2026-12-11
 - [x] https://www.clinicamedicamichoacana.com/en/promociones  — cambiada 2026-12-11
+
+## Tanda 77 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
+
+- [x] https://www.clinicamedicamichoacana.com/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
+- [x] https://www.clinicamedicamichoacana.com/en/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11

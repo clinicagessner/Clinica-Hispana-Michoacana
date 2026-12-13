@@ -13,10 +13,10 @@ Límite de Google: **10 peticiones de indexación al día** por propiedad.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 77 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026
+## Tanda 77 — cambios del 2026-12-11 (post del blog semanal)  📨 ENVIADA 12/12/2026  ✅ PEDIDA 12/12/2026
 
-- [ ] https://www.clinicamedicamichoacana.com/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
+- [x] https://www.clinicamedicamichoacana.com/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
+- [x] https://www.clinicamedicamichoacana.com/en/blog/dolor-de-oido-en-adultos-cuando-consultar  — cambiada 2026-12-11
 
 ## Tanda 78
 

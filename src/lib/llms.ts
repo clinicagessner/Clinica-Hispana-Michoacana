@@ -10,6 +10,7 @@ import { HOME_FAQS } from "@/lib/home-faqs";
 import { getAllPosts } from "@/lib/blog";
 import { getLocalizedFaq, getLocalizedService } from "@/lib/utils";
 import type { Locale } from "@/types";
+import { I693_AVISO, I693_PAUSADO, I693_POST_SLUGS, I693_SERVICE_SLUGS } from "@/lib/pausas";
 
 /**
  * `llms.txt` y `llms-full.txt` generados desde el contenido real. Antes eran
@@ -30,6 +31,26 @@ function url(path: string, locale: Locale): string {
 
 function link(text: string, path: string, locale: Locale): string {
   return `[${text}](${url(path, locale)})`;
+}
+
+// Coletilla del I-693 pausado: los asistentes de IA citan llms.txt tal cual.
+function pausa(locale: Locale): string {
+  if (!I693_PAUSADO) return "";
+  return locale === "en"
+    ? " (Temporarily paused until further notice.)"
+    : " (Temporalmente pausado hasta nuevo aviso.)";
+}
+const pausaServicio = (slug: string, locale: Locale) =>
+  I693_SERVICE_SLUGS.includes(slug) ? pausa(locale) : "";
+const pausaPost = (slug: string, locale: Locale) =>
+  I693_POST_SLUGS.includes(slug) ? pausa(locale) : "";
+function pausaTexto(text: string, locale: Locale): string {
+  if (!I693_PAUSADO || !/I-693/.test(text) || /paus/i.test(text)) return text;
+  return `${text} ${
+    locale === "en"
+      ? "(Only the I-693 immigration exam is temporarily paused until further notice; all other services continue as usual.)"
+      : "(Solo el examen de inmigración I-693 está temporalmente pausado hasta nuevo aviso; los demás servicios siguen con normalidad.)"
+  }`;
 }
 
 function nap(locale: Locale): string {
@@ -69,8 +90,12 @@ export function buildLlmsTxt(): string {
 
   out.push(`# ${SITE_CONFIG.name}`);
   out.push("");
-  out.push(`> ${SITE_CONFIG.description}`);
+  out.push(`> ${pausaTexto(SITE_CONFIG.description, "es")}`);
   out.push("");
+  if (I693_PAUSADO) {
+    out.push(`Aviso: ${I693_AVISO.es.text} Los demás servicios siguen con normalidad.`);
+    out.push("");
+  }
 
   out.push("## Datos de la clínica / Clinic details");
   out.push("");
@@ -80,14 +105,14 @@ export function buildLlmsTxt(): string {
   out.push("## Servicios");
   out.push("");
   for (const s of services("es")) {
-    out.push(`- ${link(s.title, `/services/${s.slug}`, "es")} — ${s.description}`);
+    out.push(`- ${link(s.title, `/services/${s.slug}`, "es")} — ${s.description}${pausaServicio(s.slug, "es")}`);
   }
   out.push("");
 
   out.push("## Services (English)");
   out.push("");
   for (const s of services("en")) {
-    out.push(`- ${link(s.title, `/services/${s.slug}`, "en")} — ${s.description}`);
+    out.push(`- ${link(s.title, `/services/${s.slug}`, "en")} — ${s.description}${pausaServicio(s.slug, "en")}`);
   }
   out.push("");
 
@@ -105,17 +130,17 @@ export function buildLlmsTxt(): string {
   out.push("## Blog");
   out.push("");
   for (const post of getAllPosts("es")) {
-    out.push(`- ${link(post.title, `/blog/${post.slug}`, "es")} — ${post.description}`);
+    out.push(`- ${link(post.title, `/blog/${post.slug}`, "es")} — ${post.description}${pausaPost(post.slug, "es")}`);
   }
   for (const post of getAllPosts("en")) {
-    out.push(`- ${link(post.title, `/blog/${post.slug}`, "en")} — ${post.description}`);
+    out.push(`- ${link(post.title, `/blog/${post.slug}`, "en")} — ${post.description}${pausaPost(post.slug, "en")}`);
   }
   out.push("");
 
   out.push("## Preguntas frecuentes");
   out.push("");
   for (const faq of HOME_FAQS.map((f) => getLocalizedFaq(f, "es"))) {
-    out.push(`- **${faq.question}** ${faq.answer}`);
+    out.push(`- **${faq.question}** ${pausaTexto(faq.answer, "es")}`);
   }
   out.push("");
 
@@ -164,11 +189,15 @@ export function buildLlmsFullTxt(): string {
       out.push("");
       out.push(link(locale === "en" ? "Service page" : "Página del servicio", `/services/${s.slug}`, locale));
       out.push("");
+      if (pausaServicio(s.slug, locale)) {
+        out.push(`${locale === "en" ? "Notice" : "Aviso"}:${pausaServicio(s.slug, locale)}`);
+        out.push("");
+      }
       out.push(s.longDescription);
       out.push("");
       const faqs = getServiceFaqs(s.slug).map((f) => getLocalizedFaq(f, locale));
       for (const faq of faqs) {
-        out.push(`**${faq.question}** ${faq.answer}`);
+        out.push(`**${faq.question}** ${pausaTexto(faq.answer, locale)}`);
         out.push("");
       }
     }
@@ -195,7 +224,7 @@ export function buildLlmsFullTxt(): string {
       out.push("");
       out.push(link(locale === "en" ? "Read the post" : "Leer el artículo", `/blog/${post.slug}`, locale));
       out.push("");
-      out.push(post.description);
+      out.push(`${post.description}${pausaPost(post.slug, locale)}`);
       out.push("");
     }
   }
@@ -204,7 +233,7 @@ export function buildLlmsFullTxt(): string {
   out.push("");
   for (const locale of ["es", "en"] as const) {
     for (const faq of HOME_FAQS.map((f) => getLocalizedFaq(f, locale))) {
-      out.push(`**${faq.question}** ${faq.answer}`);
+      out.push(`**${faq.question}** ${pausaTexto(faq.answer, locale)}`);
       out.push("");
     }
   }

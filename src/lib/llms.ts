@@ -174,6 +174,12 @@ export function buildLlmsFullTxt(): string {
   out.push("");
   out.push(nap("es"));
   out.push("");
+  if (I693_PAUSADO) {
+    out.push(`Aviso: ${I693_AVISO.es.text} Los demás servicios siguen con normalidad.`);
+    out.push("");
+    out.push(`Notice: ${I693_AVISO.en.text} All other services continue as usual.`);
+    out.push("");
+  }
   out.push(
     `Índice de páginas: [llms.txt](${BASE}/llms.txt). Sitio: ${link(SITE_CONFIG.name, "/", "es")}.`,
   );

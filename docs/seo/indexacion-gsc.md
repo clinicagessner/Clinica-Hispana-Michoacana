@@ -13,6 +13,11 @@ Límite de Google: **10 peticiones de indexación al día** por propiedad.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 81 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 18/12/2026
+
+- [ ] https://www.clinicamedicamichoacana.com/blog/testosterona-baja-senales-examen-hombres-pasadena  — cambiada 2026-12-18
+- [ ] https://www.clinicamedicamichoacana.com/en/blog/testosterona-baja-senales-examen-hombres-pasadena  — cambiada 2026-12-18
+
 ## Tanda 78
 
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-09-23 · rastreada 2026-09-17 · indexada · 2 impr.

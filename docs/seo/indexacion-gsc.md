@@ -7,18 +7,18 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-18; URL Inspection API, datos ANTIGUOS del 2026-12-17: antiguos (2026-12-17): --sin-fetch):** 89 de 110 URLs del sitemap indexadas · 21 sin indexar (17 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar).
+**Estado (actualizado 2026-12-19; URL Inspection API, datos ANTIGUOS del 2026-12-17: antiguos (2026-12-17): --sin-fetch):** 89 de 112 URLs del sitemap indexadas · 23 sin indexar (17 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 18 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 81 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 18/12/2026
+## Tanda 81 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 19/12/2026
 
 - [ ] https://www.clinicamedicamichoacana.com/blog/testosterona-baja-senales-examen-hombres-pasadena  — cambiada 2026-12-18
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/testosterona-baja-senales-examen-hombres-pasadena  — cambiada 2026-12-18
 
-## Tanda 78
+## Tanda 82
 
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-09-23 · rastreada 2026-09-17 · indexada · 2 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/curacion-heridas  — cambiada 2026-09-23 · rastreada 2026-06-23 · rastreada sin indexar · 0 impr.
@@ -31,7 +31,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/services/sueros-vitaminados  — cambiada 2026-11-03 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-03 · 0 impr.
 - [ ] https://www.clinicamedicamichoacana.com/services/suturas-heridas  — cambiada 2026-09-23 · descubierta sin indexar · pedida 2026-09-27 · 0 impr.
 
-## Tanda 79
+## Tanda 83
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/drenaje-abscesos  — cambiada 2026-09-23 · rastreada 2026-07-27 · rastreada sin indexar · pedida 2026-10-05 · 1 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-11-24 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-24 · 0 impr.
@@ -44,7 +44,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/services/extraccion-implantes  — cambiada 2026-10-23 · rastreada 2026-06-27 · rastreada sin indexar · pedida 2026-11-14 · 0 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/infecciones-urinarias  — cambiada 2026-11-03 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-14 · 0 impr.
 
-## Tanda 80
+## Tanda 84
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · desconocida · pedida 2026-11-03 · 0 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/vacunas  — cambiada 2026-09-23 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-10-11 · 0 impr.

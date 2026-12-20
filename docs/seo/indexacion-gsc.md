@@ -7,13 +7,13 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-19; URL Inspection API, datos ANTIGUOS del 2026-12-17: antiguos (2026-12-17): --sin-fetch):** 89 de 112 URLs del sitemap indexadas · 23 sin indexar (17 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar · 2 sin datos).
+**Estado (actualizado 2026-12-20; URL Inspection API, datos ANTIGUOS del 2026-12-17: antiguos (2026-12-17): --sin-fetch):** 89 de 112 URLs del sitemap indexadas · 23 sin indexar (17 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar · 2 sin datos).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 18 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 81 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 19/12/2026
+## Tanda 81 — cambios del 2026-12-18 (post del blog semanal)  📨 ENVIADA 20/12/2026
 
 - [ ] https://www.clinicamedicamichoacana.com/blog/testosterona-baja-senales-examen-hombres-pasadena  — cambiada 2026-12-18
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/testosterona-baja-senales-examen-hombres-pasadena  — cambiada 2026-12-18

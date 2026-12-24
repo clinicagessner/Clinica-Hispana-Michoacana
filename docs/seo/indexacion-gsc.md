@@ -7,7 +7,7 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-23; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 91 de 112 URLs del sitemap indexadas · 21 sin indexar (17 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar).
+**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 91 de 112 URLs del sitemap indexadas · 21 sin indexar (17 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 4 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 18 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.

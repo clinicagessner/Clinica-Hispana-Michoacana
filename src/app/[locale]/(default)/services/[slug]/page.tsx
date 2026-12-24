@@ -42,6 +42,7 @@ import { BlogCard } from "@/components/blog/blog-card";
 import { getPostsForService } from "@/lib/blog";
 import { I693_SERVICE_SLUGS } from "@/lib/pausas";
 
+import { metaUnica } from "@/lib/meta-unica";
 export function generateStaticParams() {
   const slugs = getAllServiceSlugs();
   return routing.locales.flatMap((locale) =>
@@ -49,7 +50,7 @@ export function generateStaticParams() {
   );
 }
 
-export async function generateMetadata({
+async function metadataBase({
   params,
 }: {
   params: Promise<{ locale: string; slug: string }>;
@@ -341,4 +342,9 @@ export default async function ServiceDetailPage({
       </section>
     </>
   );
+}
+
+export async function generateMetadata(props: Parameters<typeof metadataBase>[0]) {
+  const { locale, slug } = await props.params;
+  return metaUnica(await metadataBase(props), "services", locale, slug);
 }

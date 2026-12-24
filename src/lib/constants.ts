@@ -355,7 +355,7 @@ Estamos sobre Spencer Hwy, en el 6500 Ste 180, a un lado de la 225 y a pocos min
 
 const WHY_EN = `## Why come to La Michoacana?
 
-We are on Spencer Hwy, at 6500 Ste 180, just off Highway 225 and minutes from Deer Park, South Houston and La Porte. We open seven days a week: Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can come after work or on the weekend without taking time off. No appointment and no insurance needed. Our whole team speaks Spanish, parking is free and the entrance is wheelchair accessible.`;
+We are on Spencer Hwy, at 6500 Ste 180, just off Highway 225 and minutes from Deer Park, South Houston and La Porte. We open seven days a week: Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, so you can come after work or on the weekend without taking time off. Just walk in, with or without insurance. Everyone on our team speaks Spanish, the parking lot costs nothing and the entrance works for wheelchairs.`;
 
 const PAYMENT_ES = `## Cómo se paga
 

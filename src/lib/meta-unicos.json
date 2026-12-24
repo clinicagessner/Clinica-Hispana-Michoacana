@@ -168,5 +168,16 @@
  },
  "en|blog|atencion-medica-sin-seguro-pasadena": {
   "t": "Healthcare without insurance in Pasadena: your options | La Michoacana"
+ },
+ "en|pagina|services": {
+  "d": "Professional care in Spanish, with affordable pricing and walk-ins welcome. Nueva Salud Michoacana."
+ },
+ "es|pagina|blog": {
+  "t": "Blog de salud | Nueva Salud Michoacana",
+  "d": "Guías y consejos de salud en español del equipo de Nueva Salud Michoacana, en Spencer Hwy, Pasadena."
+ },
+ "en|pagina|blog": {
+  "t": "Health blog | Nueva Salud Michoacana",
+  "d": "Health guides and tips from the Nueva Salud Michoacana team, on Spencer Hwy, Pasadena."
  }
 }

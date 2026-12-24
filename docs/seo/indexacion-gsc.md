@@ -20,6 +20,19 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-12-25
 
+## Tanda 86 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
+- [ ] https://www.clinicamedicamichoacana.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/tiroides  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/ginecologia  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-embarazo  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/anticonceptivos  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/extraccion-implantes  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/salud-hombre  — cambiada 2026-12-25
+
 ## Tanda 82
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-tuberculosis  — cambiada 2026-09-23 · rastreada 2026-08-03 · rastreada sin indexar · 4 impr.
@@ -41,14 +54,10 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/services/cirugias-menores  — cambiada 2026-09-23 · rastreada 2026-08-03 · rastreada sin indexar · pedida 2026-10-11 · 3 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/drenaje-abscesos  — cambiada 2026-09-23 · rastreada 2026-07-27 · rastreada sin indexar · pedida 2026-10-05 · 2 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/electrocardiograma  — cambiada 2026-11-24 · rastreada 2026-08-02 · rastreada sin indexar · pedida 2026-11-24 · 2 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-respiratorias  — cambiada 2026-09-23 · rastreada 2026-07-31 · rastreada sin indexar · pedida 2026-10-11 · 2 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-11-24 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-24 · 1 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/extraccion-implantes  — cambiada 2026-10-23 · rastreada 2026-06-27 · rastreada sin indexar · pedida 2026-11-14 · 1 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/infecciones-urinarias  — cambiada 2026-11-03 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-14 · 1 impr.
 
 ## Tanda 84
 
-- [ ] https://www.clinicamedicamichoacana.com/en/services/anticonceptivos  — cambiada 2026-10-23 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-10-26 · 0 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/sueros-vitaminados  — cambiada 2026-11-03 · descubierta sin indexar · pedida 2026-11-03 · 0 impr.
 
 ## Notas anteriores (texto previo del archivo, sin actualizar)

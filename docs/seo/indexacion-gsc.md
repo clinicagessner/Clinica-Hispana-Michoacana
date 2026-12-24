@@ -13,6 +13,13 @@ Límite de Google: **10 peticiones de indexación al día** por propiedad.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
+## Tanda 85 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+
+- [ ] https://www.clinicamedicamichoacana.com/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/promociones  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-12-25
+
 ## Tanda 82
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-tuberculosis  — cambiada 2026-09-23 · rastreada 2026-08-03 · rastreada sin indexar · 4 impr.

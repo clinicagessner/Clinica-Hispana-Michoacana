@@ -383,9 +383,9 @@ export const SERVICES: Service[] = [
     title: "Control de Diabetes, Hipertensión y Colesterol",
     titleEn: "Diabetes, Hypertension & Cholesterol Care",
     shortDescription:
-      "Exámenes y control de diabetes, presión alta y dislipidemias (colesterol y triglicéridos), con seguimiento cercano.",
+      "Control de diabetes, hipertensión y dislipidemias en Spencer Hwy, Pasadena. Laboratorio y seguimiento. Solo llega; no ocupas cita.",
     shortDescriptionEn:
-      "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
+      "Diabetes, hypertension and dyslipidemia management on Spencer Hwy, Pasadena. Lab work and follow-up. Just show up; no appointment necessary.",
     description:
       "Control de diabetes, hipertensión y dislipidemias en Spencer Hwy, Pasadena. Laboratorio y seguimiento. Solo llega; no ocupas cita.",
     descriptionEn:
@@ -469,9 +469,9 @@ ${AREAS_EN}`,
     title: "Exámenes y Tratamiento de la Tiroides",
     titleEn: "Thyroid Testing & Treatment",
     shortDescription:
-      "Diagnóstico y tratamiento de enfermedades de la tiroides (hipotiroidismo e hipertiroidismo) con seguimiento en español.",
+      "Exámenes y tratamiento de la tiroides en Spencer Hwy, Pasadena. Pruebas de laboratorio y control. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Diagnosis and treatment of thyroid conditions (hypothyroidism and hyperthyroidism) with follow-up in Spanish.",
+      "Thyroid testing and treatment on Spencer Hwy, Pasadena. Lab tests and follow-up. Friendly care in Spanish and comfortable prices.",
     description:
       "Exámenes y tratamiento de la tiroides en Spencer Hwy, Pasadena. Pruebas de laboratorio y control. Trato cercano en español y precios cómodos.",
     descriptionEn:
@@ -563,9 +563,9 @@ ${AREAS_EN}`,
     title: "Exámenes y Tratamiento de Alergias",
     titleEn: "Allergy Testing & Treatment",
     shortDescription:
-      "Evaluación y tratamiento de alergias estacionales, respiratorias y de la piel, con atención en español.",
+      "Exámenes y tratamiento de alergias en Spencer Hwy, Pasadena. Diagnóstico y manejo.",
     shortDescriptionEn:
-      "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
+      "Allergy testing and treatment on Spencer Hwy, Pasadena. Diagnosis and management.",
     description:
       "Exámenes y tratamiento de alergias en Spencer Hwy, Pasadena. Diagnóstico y manejo.",
     descriptionEn:
@@ -657,9 +657,9 @@ ${AREAS_EN}`,
     title: "Pruebas de Flu y COVID y Enfermedades Respiratorias",
     titleEn: "Flu & COVID Testing and Respiratory Illness Care",
     shortDescription:
-      "Pruebas de detección de influenza (flu) y COVID, y tratamiento de gripe, tos y enfermedades respiratorias.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, Pasadena. Sin cita previa. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
+      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, Pasadena. Walk-ins welcome. Friendly care in Spanish and comfortable prices.",
     description:
       "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, Pasadena. Sin cita previa. Trato cercano en español y precios cómodos.",
     descriptionEn:
@@ -751,9 +751,9 @@ ${AREAS_EN}`,
     title: "Chequeos Físicos Escolares y Deportivos",
     titleEn: "School & Sports Physical Exams",
     shortDescription:
-      "Exámenes físicos para la escuela y los deportes, rápidos y con los formularios completados.",
+      "Chequeos físicos escolares y deportivos en Spencer Hwy, Pasadena. Rápidos. Solo llega; no ocupas cita.",
     shortDescriptionEn:
-      "Physical exams for school and sports, fast and with the forms completed.",
+      "School and sports physical exams on Spencer Hwy, Pasadena. Fast. Just show up; no appointment necessary.",
     description:
       "Chequeos físicos escolares y deportivos en Spencer Hwy, Pasadena. Rápidos. Solo llega; no ocupas cita.",
     descriptionEn:
@@ -983,9 +983,9 @@ ${AREAS_EN}`,
     title: "Examen y Diagnóstico de Embarazo",
     titleEn: "Pregnancy Testing & Confirmation",
     shortDescription:
-      "Pruebas de embarazo confiables y orientación sobre tus siguientes pasos, en español.",
+      "Examen y diagnóstico de embarazo en Spencer Hwy, Pasadena. Pruebas confiables y orientación. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
+      "Pregnancy testing and confirmation on Spencer Hwy, Pasadena. Reliable tests and guidance. Friendly care in Spanish and comfortable prices.",
     description:
       "Examen y diagnóstico de embarazo en Spencer Hwy, Pasadena. Pruebas confiables y orientación. Trato cercano en español y precios cómodos.",
     descriptionEn:
@@ -1085,9 +1085,9 @@ ${AREAS_EN}`,
     title: "Tratamientos Anticonceptivos",
     titleEn: "Contraceptive Methods",
     shortDescription:
-      "Orientación y métodos anticonceptivos (pastillas, inyección y más) para decidir con información, en español.",
+      "Tratamientos anticonceptivos en Spencer Hwy, Pasadena: orientación, pastillas e inyección. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
+      "Contraceptive methods on Spencer Hwy, Pasadena: guidance, pills and injection. Friendly care in Spanish and comfortable prices.",
     description:
       "Tratamientos anticonceptivos en Spencer Hwy, Pasadena: orientación, pastillas e inyección. Trato cercano en español y precios cómodos.",
     descriptionEn:
@@ -1179,9 +1179,9 @@ ${AREAS_EN}`,
     title: "Extracción de Implantes Subdérmicos",
     titleEn: "Subdermal Implant Removal",
     shortDescription:
-      "Retiro seguro de implantes anticonceptivos subdérmicos del brazo, por personal capacitado.",
+      "Extracción de implantes subdérmicos en Spencer Hwy, Pasadena, procedimiento seguro. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Safe removal of subdermal arm contraceptive implants by trained staff.",
+      "Subdermal implant removal on Spencer Hwy, Pasadena, a safe procedure. Friendly care in Spanish and comfortable prices.",
     description:
       "Extracción de implantes subdérmicos en Spencer Hwy, Pasadena, procedimiento seguro. Trato cercano en español y precios cómodos.",
     descriptionEn:
@@ -1274,9 +1274,9 @@ ${AREAS_EN}`,
     title: "Salud del Hombre: Próstata (PSA) y Perfil Hormonal",
     titleEn: "Men's Health: Prostate (PSA) & Hormone Panel",
     shortDescription:
-      "Exámenes de salud del hombre: antígeno prostático (PSA), testosterona y chequeo general, en español.",
+      "Exámenes del hombre en Spencer Hwy, Pasadena: antígeno prostático (PSA) y perfil hormonal. Laboratorio y atención.",
     shortDescriptionEn:
-      "Men's health exams: prostate antigen (PSA), testosterone and general checkup, in Spanish.",
+      "Men's health exams on Spencer Hwy, Pasadena: prostate antigen (PSA) and hormone panel. Lab work and care.",
     description:
       "Exámenes del hombre en Spencer Hwy, Pasadena: antígeno prostático (PSA) y perfil hormonal. Laboratorio y atención.",
     descriptionEn:
@@ -1369,9 +1369,9 @@ ${AREAS_EN}`,
     title: "Análisis y Exámenes de Sangre | Laboratorio",
     titleEn: "Blood Tests & Blood Work | Lab",
     shortDescription:
-      "Análisis de sangre completos con resultados rápidos e interpretación en español, sin cita previa.",
+      "Análisis y exámenes de sangre en Spencer Hwy, Pasadena: biometría, química, glucosa, colesterol y más. Resultados.",
     shortDescriptionEn:
-      "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
+      "Blood tests on Spencer Hwy, Pasadena: CBC, chemistry, glucose, cholesterol and more. Results. Friendly care in Spanish and comfortable prices.",
     description:
       "Análisis y exámenes de sangre en Spencer Hwy, Pasadena: biometría, química, glucosa, colesterol y más. Resultados.",
     descriptionEn:
@@ -1602,9 +1602,9 @@ ${AREAS_EN}`,
     title: "Exámenes de Heces Fecales",
     titleEn: "Stool Tests",
     shortDescription:
-      "Análisis de heces fecales para detectar infecciones y problemas digestivos, en español.",
+      "Exámenes de heces fecales en Spencer Hwy, Pasadena. Detección de parásitos e infecciones.",
     shortDescriptionEn:
-      "Stool analysis to detect infections and digestive problems, in Spanish.",
+      "Stool tests on Spencer Hwy, Pasadena. Detection of parasites and infections.",
     description:
       "Exámenes de heces fecales en Spencer Hwy, Pasadena. Detección de parásitos e infecciones.",
     descriptionEn:
@@ -1696,9 +1696,9 @@ ${AREAS_EN}`,
     title: "Prueba de Estreptococo (Strep Test)",
     titleEn: "Strep Test",
     shortDescription:
-      "Prueba rápida de estreptococo (strep) para el dolor de garganta, con resultado el mismo día.",
+      "Prueba de estreptococo (strep test) en Spencer Hwy, Pasadena. Resultado rápido y tratamiento. Solo llega; no ocupas cita.",
     shortDescriptionEn:
-      "Rapid strep test for sore throat, with same-day result.",
+      "Strep test on Spencer Hwy, Pasadena. Fast result and treatment. Just show up; no appointment necessary.",
     description:
       "Prueba de estreptococo (strep test) en Spencer Hwy, Pasadena. Resultado rápido y tratamiento. Solo llega; no ocupas cita.",
     descriptionEn:
@@ -1790,9 +1790,9 @@ ${AREAS_EN}`,
     title: "Examen de Tuberculosis (TB)",
     titleEn: "Tuberculosis (TB) Test",
     shortDescription:
-      "Prueba de tuberculosis (PPD) para trabajo, escuela o trámites, con lectura en español.",
+      "Examen de tuberculosis (TB/PPD) en Spencer Hwy, Pasadena. Para trabajo y escuela.",
     shortDescriptionEn:
-      "Tuberculosis (PPD) test for work, school or paperwork, with reading in Spanish.",
+      "Tuberculosis (TB/PPD) test on Spencer Hwy, Pasadena. For work and school.",
     description:
       "Examen de tuberculosis (TB/PPD) en Spencer Hwy, Pasadena. Para trabajo y escuela.",
     descriptionEn:
@@ -1884,9 +1884,9 @@ ${AREAS_EN}`,
     title: "Pruebas de Enfermedades de Transmisión Sexual (STD)",
     titleEn: "Sexually Transmitted Disease (STD) Testing",
     shortDescription:
-      "Pruebas de enfermedades de transmisión sexual confidenciales y sin juicios, con tratamiento.",
+      "Pruebas de ETS/STD confidenciales en Spencer Hwy, Pasadena. Resultados y tratamiento. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
+      "Confidential STD testing on Spencer Hwy, Pasadena. Results and treatment. Friendly care in Spanish and comfortable prices.",
     description:
       "Pruebas de ETS/STD confidenciales en Spencer Hwy, Pasadena. Resultados y tratamiento. Trato cercano en español y precios cómodos.",
     descriptionEn:
@@ -1978,9 +1978,9 @@ ${AREAS_EN}`,
     title: "Exámenes de Alcohol y Drogas",
     titleEn: "Alcohol & Drug Testing",
     shortDescription:
-      "Pruebas de alcohol y drogas para trabajo y trámites, rápidas y con documentación.",
+      "Exámenes de alcohol y drogas en Spencer Hwy, Pasadena. Para empleo y trámites. Solo llega; no ocupas cita.",
     shortDescriptionEn:
-      "Alcohol and drug testing for work and paperwork, fast and with documentation.",
+      "Alcohol and drug testing on Spencer Hwy, Pasadena. For employment and paperwork. Just show up; no appointment necessary.",
     description:
       "Exámenes de alcohol y drogas en Spencer Hwy, Pasadena. Para empleo y trámites. Solo llega; no ocupas cita.",
     descriptionEn:
@@ -2080,9 +2080,9 @@ ${AREAS_EN}`,
     title: "Electrocardiograma (EKG)",
     titleEn: "Electrocardiogram (EKG)",
     shortDescription:
-      "Electrocardiograma (EKG) rápido y sin dolor para evaluar la salud de tu corazón, en español.",
+      "Electrocardiograma EKG en Spencer Hwy, Pasadena, rápido y sin dolor. Resultados y atención. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
+      "Electrocardiogram EKG on Spencer Hwy, Pasadena, fast and painless. Results and care. Friendly care in Spanish and comfortable prices.",
     description:
       "Electrocardiograma EKG en Spencer Hwy, Pasadena, rápido y sin dolor. Resultados y atención. Trato cercano en español y precios cómodos.",
     descriptionEn:
@@ -2174,9 +2174,9 @@ ${AREAS_EN}`,
     title: "Ultrasonido y Ecografía",
     titleEn: "Ultrasound & Sonography",
     shortDescription:
-      "Ultrasonidos diagnósticos y de embarazo con equipo moderno y atención en español.",
+      "Ultrasonido y ecografía en Spencer Hwy, Pasadena: abdominal, pélvico y de embarazo. Solo llega; no ocupas cita.",
     shortDescriptionEn:
-      "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
+      "Ultrasound and sonography on Spencer Hwy, Pasadena: abdominal, pelvic and pregnancy. Just show up; no appointment necessary.",
     description:
       "Ultrasonido y ecografía en Spencer Hwy, Pasadena: abdominal, pélvico y de embarazo. Solo llega; no ocupas cita.",
     descriptionEn:
@@ -2277,9 +2277,9 @@ ${AREAS_EN}`,
     title: "Examen Físico DOT - Licencia CDL",
     titleEn: "DOT Physical Exam - CDL License",
     shortDescription:
-      "Examen físico DOT para conductores comerciales (CDL), en español y sin cita.",
+      "DOT physical cerca de ti en Spencer Hwy, Pasadena, TX: examen físico DOT para tu licencia CDL, en español o en inglés y sin cita. Con precios accesibles.",
     shortDescriptionEn:
-      "DOT physical exam for commercial drivers (CDL), in Spanish and walk-in.",
+      "Looking for a DOT physical near you? Walk-in DOT physical exam on Spencer Hwy in Pasadena, TX for your CDL license, in English or Spanish. Affordable pricing.",
     description:
       "DOT physical cerca de ti en Spencer Hwy, Pasadena, TX: examen físico DOT para tu licencia CDL, en español o en inglés y sin cita. Con precios accesibles.",
     descriptionEn:
@@ -2371,9 +2371,9 @@ ${AREAS_EN}`,
     title: "Examen Médico de Inmigración I-693",
     titleEn: "Immigration Medical Exam I-693",
     shortDescription:
-      "Examen médico de inmigración con médico autorizado por USCIS y el Formulario I-693 sellado.",
+      "Examen médico de inmigración I-693 en Spencer Hwy, Pasadena con médico autorizado por USCIS. Vacunas y formulario sellado.",
     shortDescriptionEn:
-      "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
+      "I-693 immigration medical exam on Spencer Hwy, Pasadena with a USCIS-authorized physician. Vaccines and sealed form.",
     description:
       "Examen médico de inmigración I-693 en Spencer Hwy, Pasadena con médico autorizado por USCIS. Vacunas y formulario sellado.",
     descriptionEn:
@@ -2473,9 +2473,9 @@ ${AREAS_EN}`,
     title: "Vacunas contra la Influenza y Toxoide Tetánico",
     titleEn: "Flu and Tetanus (Tdap) Vaccines",
     shortDescription:
-      "Vacuna contra la influenza (flu) y toxoide tetánico, aplicadas por personal médico, en español.",
+      "Vacunas de flu y toxoide tetánico en Spencer Hwy, Pasadena. Aplicación por personal médico.",
     shortDescriptionEn:
-      "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
+      "Flu and tetanus vaccines on Spencer Hwy, Pasadena. Administered by medical staff.",
     description:
       "Vacunas de flu y toxoide tetánico en Spencer Hwy, Pasadena. Aplicación por personal médico.",
     descriptionEn:
@@ -2567,9 +2567,9 @@ ${AREAS_EN}`,
     title: "Suero de Vitamina B12 (Terapia IV)",
     titleEn: "Vitamin B12 IV Therapy",
     shortDescription:
-      "Suero intravenoso de vitamina B12, aplicado por personal médico.",
+      "Suero de vitamina B12 (terapia IV) en Spencer Hwy, Pasadena. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Intravenous vitamin B12 drip, administered by medical staff.",
+      "Vitamin B12 IV therapy on Spencer Hwy, Pasadena. Friendly care in Spanish and comfortable prices.",
     description:
       "Suero de vitamina B12 (terapia IV) en Spencer Hwy, Pasadena. Trato cercano en español y precios cómodos.",
     descriptionEn:
@@ -2653,9 +2653,9 @@ ${AREAS_EN}`,
     title: "Suturas de Heridas",
     titleEn: "Wound Suturing",
     shortDescription:
-      "Suturas (puntos) para cerrar heridas de forma segura, sin cita previa y en español.",
+      "Suturas de heridas en Spencer Hwy, Pasadena. Cierre de cortes y heridas. Solo llega; no ocupas cita.",
     shortDescriptionEn:
-      "Sutures (stitches) to close wounds safely, walk-ins welcome and in Spanish.",
+      "Wound suturing on Spencer Hwy, Pasadena. Closing cuts and wounds. Just show up; no appointment necessary.",
     description:
       "Suturas de heridas en Spencer Hwy, Pasadena. Cierre de cortes y heridas. Solo llega; no ocupas cita.",
     descriptionEn:
@@ -2747,9 +2747,9 @@ ${AREAS_EN}`,
     title: "Cura y Curación de Heridas",
     titleEn: "Wound Care",
     shortDescription:
-      "Limpieza, curación y cambio de vendajes de heridas para una buena cicatrización, en español.",
+      "Cura y curación de heridas en Spencer Hwy, Pasadena. Limpieza y vendajes. Solo llega; no ocupas cita.",
     shortDescriptionEn:
-      "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
+      "Wound care on Spencer Hwy, Pasadena. Cleaning and dressings. Just show up; no appointment necessary.",
     description:
       "Cura y curación de heridas en Spencer Hwy, Pasadena. Limpieza y vendajes. Solo llega; no ocupas cita.",
     descriptionEn:
@@ -2841,9 +2841,9 @@ ${AREAS_EN}`,
     title: "Cirugías Menores",
     titleEn: "Minor Surgery",
     shortDescription:
-      "Procedimientos de cirugía menor ambulatoria (lunares, quistes, lipomas) con anestesia local.",
+      "Cirugías menores en Spencer Hwy, Pasadena: lunares, quistes y lipomas. Procedimiento ambulatorio.",
     shortDescriptionEn:
-      "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
+      "Minor surgery on Spencer Hwy, Pasadena: moles, cysts and lipomas. Outpatient procedure.",
     description:
       "Cirugías menores en Spencer Hwy, Pasadena: lunares, quistes y lipomas. Procedimiento ambulatorio.",
     descriptionEn:
@@ -2943,9 +2943,9 @@ ${AREAS_EN}`,
     title: "Drenaje de Abscesos",
     titleEn: "Abscess Drainage",
     shortDescription:
-      "Drenaje de abscesos e infecciones de piel para aliviar el dolor y favorecer la curación.",
+      "Drenaje de abscesos en Spencer Hwy, Pasadena. Tratamiento de infecciones de piel. Solo llega; no ocupas cita.",
     shortDescriptionEn:
-      "Drainage of abscesses and skin infections to relieve pain and promote healing.",
+      "Abscess drainage on Spencer Hwy, Pasadena. Treatment of skin infections. Just show up; no appointment necessary.",
     description:
       "Drenaje de abscesos en Spencer Hwy, Pasadena. Tratamiento de infecciones de piel. Solo llega; no ocupas cita.",
     descriptionEn:
@@ -3037,9 +3037,9 @@ ${AREAS_EN}`,
     title: "Extracción de Uñas Encarnadas",
     titleEn: "Ingrown Toenail Removal",
     shortDescription:
-      "Tratamiento de uñas encarnadas para aliviar el dolor y prevenir infecciones, en español.",
+      "Extracción de uñas encarnadas en Spencer Hwy, Pasadena. Procedimiento con anestesia local. Trato cercano en español y precios cómodos.",
     shortDescriptionEn:
-      "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
+      "Ingrown toenail removal on Spencer Hwy, Pasadena. Procedure with local anesthesia. Friendly care in Spanish and comfortable prices.",
     description:
       "Extracción de uñas encarnadas en Spencer Hwy, Pasadena. Procedimiento con anestesia local. Trato cercano en español y precios cómodos.",
     descriptionEn:

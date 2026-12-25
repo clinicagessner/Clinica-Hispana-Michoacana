@@ -20,90 +20,132 @@ import type { Locale } from "@/types";
 
 // COPY local bilingüe (sin message keys), propio de esta landing.
 const COPY = {
-  es: {
-    metaTitle: "Clínica Hispana Sin Cita en Pasadena - Walk-in en Español",
-    metaDescription:
-      "Atención médica sin cita previa en Pasadena, en español y con precios accesibles, sin necesidad de seguro. Abierto de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
-    eyebrow: "Atención sin cita previa",
-    title: "Tu clínica hispana sin cita: te atendemos hoy, en español",
-    subtitle:
-      "No necesitas agendar. Llega a Clínica Hispana Nueva Salud Michoacana cuando lo necesites: te recibimos con precios accesibles y sin necesidad de seguro, todos los días (lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM).",
-    call: "Llamar ahora",
-    directions: "Cómo llegar",
-    benefitsTitle: "Por qué venir sin cita",
-    benefits: [
-      { title: "Sin cita previa", body: "Llega cuando puedas; te atendemos el mismo día." },
-      { title: "Sin seguro necesario", body: "Precios accesibles y transparentes para todos." },
-      { title: "100% en español", body: "Un equipo que te escucha y te explica en tu idioma." },
-      { title: "Todos los días", body: "Abierto de lunes a sábado, de 9 AM a 9 PM y domingo de 9 AM a 7 PM." },
-    ],
-    stepsTitle: "Cómo funciona",
-    steps: [
-      { n: "1", title: "Llega o llama", body: "Ven directamente o llámanos para avisar que vas en camino." },
-      { n: "2", title: "Te evaluamos", body: "Nuestro equipo médico te atiende en español el mismo día." },
-      { n: "3", title: "Recibes tu plan", body: "Diagnóstico, tratamiento y los siguientes pasos, claros." },
-    ],
-    faqTitle: "Preguntas frecuentes",
-    faqs: [
+  "es": {
+    "metaTitle": "Clínica Hispana Sin Cita en Pasadena - Walk-in en Español",
+    "metaDescription": "Atención médica sin cita previa en Pasadena, en español y con precios accesibles, sin necesidad de seguro. Abierto de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
+    "eyebrow": "Pasadena, TX · llegue cuando guste",
+    "title": "Médico sin cita en Spencer Hwy, Pasadena",
+    "subtitle": "Si amaneció con malestar, no espere a que le den turno. Clínica Hispana Nueva Salud Michoacana recibe pacientes de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, aunque no tenga seguro, y todo se le explica en español.",
+    "call": "Llamar ahora",
+    "directions": "Cómo llegar",
+    "benefitsTitle": "Ventajas para su familia",
+    "benefits": [
       {
-        question: "¿De verdad no necesito cita?",
-        answer: "Correcto. Puedes llegar sin cita de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
+        "title": "Turno al llegar",
+        "body": "Usted llega, toma su lugar y lo llamamos."
       },
       {
-        question: "¿Atienden si no tengo seguro?",
-        answer: "Sí. No necesitas seguro médico; manejamos precios accesibles.",
+        "title": "Costos a la vista",
+        "body": "Pregunte el precio en recepción antes de decidir."
       },
       {
-        question: "¿Qué servicios puedo recibir sin cita?",
-        answer:
-          "Consultas de medicina familiar, laboratorio, exámenes, tratamiento de infecciones y más.",
+        "title": "Personal hispano",
+        "body": "Nadie tiene que traducirle nada."
       },
+      {
+        "title": "Siete días",
+        "body": "Lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM."
+      }
     ],
-    finalTitle: "Estamos abiertos. Ven cuando nos necesites.",
-    finalBody: "6500 Spencer Hwy Ste 180, Pasadena, TX 77505",
+    "stepsTitle": "Así de sencillo",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Preséntese en recepción",
+        "body": "Traiga una identificación y la lista de sus medicinas, si toma alguna."
+      },
+      {
+        "n": "2",
+        "title": "Pase a consulta",
+        "body": "El médico lo examina y pide análisis solo si hacen falta."
+      },
+      {
+        "n": "3",
+        "title": "Llévese su plan",
+        "body": "Tratamiento, receta y fecha de control, por escrito."
+      }
+    ],
+    "faqTitle": "Preguntas frecuentes",
+    "faqs": [
+      {
+        "question": "¿Tengo que apartar turno por teléfono?",
+        "answer": "No hace falta. Atendemos conforme van llegando, de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM."
+      },
+      {
+        "question": "¿Cuánto cuesta si no cuento con seguro?",
+        "answer": "Depende de la consulta; en recepción le dan el precio antes de atenderlo."
+      },
+      {
+        "question": "¿Qué atienden sin cita?",
+        "answer": "Resfriados, infecciones, heridas menores, exámenes físicos, laboratorio y seguimiento de diabetes o presión."
+      }
+    ],
+    "finalTitle": "Lo esperamos en Pasadena, sin turno previo.",
+    "finalBody": "6500 Spencer Hwy Ste 180, Pasadena, TX 77505"
   },
-  en: {
-    metaTitle: "Hispanic Walk-in Clinic in Pasadena - No Appointment, Spanish",
-    metaDescription:
-      "Walk-in medical care in Pasadena, in Spanish, with affordable pricing, no insurance required. Open Monday to Saturday, from 9 AM to 9 PM and Sunday from 9 AM to 7 PM.",
-    eyebrow: "Walk-ins welcome",
-    title: "Your Hispanic walk-in clinic—we see you today, in Spanish",
-    subtitle:
-      "No need to schedule. Come to Clínica Hispana Nueva Salud Michoacana whenever you need: we see you with affordable pricing and no insurance required, every day (Monday to Saturday 9 AM to 9 PM, Sunday 9 AM to 7 PM).",
-    call: "Call now",
-    directions: "Get directions",
-    benefitsTitle: "Why walk in",
-    benefits: [
-      { title: "No appointment", body: "Come when you can; we see you the same day." },
-      { title: "No insurance needed", body: "Affordable, transparent pricing for everyone." },
-      { title: "100% in Spanish", body: "A team that listens and explains in your language." },
-      { title: "Every day", body: "Open Monday to Saturday, from 9 AM to 9 PM and Sunday from 9 AM to 7 PM." },
-    ],
-    stepsTitle: "How it works",
-    steps: [
-      { n: "1", title: "Walk in or call", body: "Come directly or call to let us know you're on the way." },
-      { n: "2", title: "We evaluate you", body: "Our medical team sees you in Spanish the same day." },
-      { n: "3", title: "Get your plan", body: "Clear diagnosis, treatment and next steps." },
-    ],
-    faqTitle: "Frequently asked questions",
-    faqs: [
+  "en": {
+    "metaTitle": "Hispanic Walk-in Clinic in Pasadena - No Appointment, Spanish",
+    "metaDescription": "Walk-in medical care in Pasadena, in Spanish, with affordable pricing, no insurance required. Open Monday to Saturday, from 9 AM to 9 PM and Sunday from 9 AM to 7 PM.",
+    "eyebrow": "Pasadena, TX · come when you like",
+    "title": "Walk-in doctor on Spencer Hwy, Pasadena",
+    "subtitle": "Woke up feeling sick? Don't wait for a slot. Clínica Hispana Nueva Salud Michoacana receives patients Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, even without insurance, and everything is explained in Spanish.",
+    "call": "Call now",
+    "directions": "Get directions",
+    "benefitsTitle": "Advantages for your family",
+    "benefits": [
       {
-        question: "Do I really not need an appointment?",
-        answer: "Correct. You can walk in Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM.",
+        "title": "A turn on arrival",
+        "body": "You arrive, take your place and we call you."
       },
       {
-        question: "Do you see patients without insurance?",
-        answer: "Yes. You don't need insurance; we offer affordable pricing.",
+        "title": "Costs in plain view",
+        "body": "Ask the price at the front desk before deciding."
       },
       {
-        question: "Which services can I get as a walk-in?",
-        answer:
-          "Family medicine visits, lab work, exams, infection treatment and more.",
+        "title": "Hispanic staff",
+        "body": "Nobody has to translate for you."
       },
+      {
+        "title": "Seven days",
+        "body": "Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM."
+      }
     ],
-    finalTitle: "We're open. Come whenever you need us.",
-    finalBody: "6500 Spencer Hwy Ste 180, Pasadena, TX 77505",
-  },
+    "stepsTitle": "That simple",
+    "steps": [
+      {
+        "n": "1",
+        "title": "Check in at the desk",
+        "body": "Bring an ID and your medication list, if you take any."
+      },
+      {
+        "n": "2",
+        "title": "Go in for the visit",
+        "body": "The physician examines you and orders tests only when needed."
+      },
+      {
+        "n": "3",
+        "title": "Take your plan home",
+        "body": "Treatment, prescription and follow-up date, in writing."
+      }
+    ],
+    "faqTitle": "Frequently asked questions",
+    "faqs": [
+      {
+        "question": "Do I have to reserve a turn by phone?",
+        "answer": "No need. We see people as they arrive, Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM."
+      },
+      {
+        "question": "What does it cost if I'm uninsured?",
+        "answer": "It depends on the visit; the front desk gives you the price beforehand."
+      },
+      {
+        "question": "What do you treat on a walk-in basis?",
+        "answer": "Colds, infections, minor wounds, physicals, lab work and diabetes or blood pressure follow-up."
+      }
+    ],
+    "finalTitle": "We'll be waiting in Pasadena, no slot required.",
+    "finalBody": "6500 Spencer Hwy Ste 180, Pasadena, TX 77505"
+  }
 } as const;
 
 const BENEFIT_ICONS = [DoorOpen, Wallet, HeartHandshake, Clock];

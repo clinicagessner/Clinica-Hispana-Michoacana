@@ -22,7 +22,7 @@ import type { Locale } from "@/types";
 const COPY = {
   "es": {
     "metaTitle": "Clínica Hispana Sin Cita en Pasadena - Walk-in en Español",
-    "metaDescription": "Atención médica sin cita previa en Pasadena, en español y con precios accesibles, sin necesidad de seguro. Abierto de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
+    "metaDescription": "Atención médica sin cita en Pasadena, en español y sin seguro. Lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM.",
     "eyebrow": "Pasadena, TX · llegue cuando guste",
     "title": "Médico sin cita en Spencer Hwy, Pasadena",
     "subtitle": "Si amaneció con malestar, no espere a que le den turno. Clínica Hispana Nueva Salud Michoacana recibe pacientes de lunes a sábado de 9 AM a 9 PM y domingo de 9 AM a 7 PM, aunque no tenga seguro, y todo se le explica en español.",
@@ -85,7 +85,7 @@ const COPY = {
   },
   "en": {
     "metaTitle": "Hispanic Walk-in Clinic in Pasadena - No Appointment, Spanish",
-    "metaDescription": "Walk-in medical care in Pasadena, in Spanish, with affordable pricing, no insurance required. Open Monday to Saturday, from 9 AM to 9 PM and Sunday from 9 AM to 7 PM.",
+    "metaDescription": "Walk-in medical care in Pasadena, in Spanish, no insurance required. Monday to Saturday 9 AM to 9 PM, Sunday 9 AM to 7 PM.",
     "eyebrow": "Pasadena, TX · come when you like",
     "title": "Walk-in doctor on Spencer Hwy, Pasadena",
     "subtitle": "Woke up feeling sick? Don't wait for a slot. Clínica Hispana Nueva Salud Michoacana receives patients Monday to Saturday from 9 AM to 9 PM and Sunday from 9 AM to 7 PM, even without insurance, and everything is explained in Spanish.",

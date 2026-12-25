@@ -162,9 +162,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Complete General Checkup",
     price: "$99",
     blurb:
-      "Cuídate hoy, vive mejor mañana. Chequeo general completo con consulta médica gratis por solo $99 (valor regular $250). Resultados rápidos y atención personalizada en español.",
+      "$99 por un chequeo general completo cuyo valor regular es $250, con la consulta médica gratis. En Michoacana le entregamos resultados rápidos y le atendemos de forma personalizada en español.",
     blurbEn:
-      "Take care of yourself today, live better tomorrow. Complete general checkup with a free medical consultation for only $99 (regular value $250). Fast results and personalized care in Spanish.",
+      "$99 for a complete general checkup regularly valued at $250, with a free medical consultation. At Michoacana you get fast results and personalized care in Spanish.",
     includes: [
       "Examen general de sangre",
       "A1C (hemoglobina glicosilada)",
@@ -187,9 +187,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Women's Intimate Health",
     price: "$69",
     blurb:
-      "¿Picazón, flujo o mal olor? No lo ignores: pueden ser señales de una infección. Te atendemos con privacidad y en español, con consulta médica incluida.",
+      "Comezón, flujo o mal olor pueden avisar de una infección y no conviene esperar. La consulta médica está incluida y la atención es privada y en español.",
     blurbEn:
-      "Itching, discharge or odor? Don't ignore it: these can be signs of an infection. We care for you privately and in Spanish, with a medical consultation included.",
+      "Itching, discharge or odor can signal an infection and it is better not to wait. The medical consultation is included and care is private and in Spanish.",
     includes: ["Cultivo íntimo", "Consulta médica", "Examen de orina gratis"],
     includesEn: [
       "Intimate culture",
@@ -252,9 +252,9 @@ const ALL_PROMOTIONS: Promotion[] = [
     titleEn: "Testosterone Test",
     price: "$79",
     blurb:
-      "¿Cansado, con menos energía o menos deseo sexual? Revisa tu testosterona: examen de testosterona más examen de orina, con consulta médica gratis, por solo $79 (precio regular $220).",
+      "Si le falta energía, se cansa pronto o ha bajado su deseo, mídase la testosterona en Pasadena: examen de testosterona y de orina con consulta médica gratis por $79, en lugar de $220.",
     blurbEn:
-      "Tired, low on energy or with less sexual desire? Check your testosterone: testosterone test plus a urine test, with a free medical consultation, for only $79 (regular price $220).",
+      "If you lack energy, tire quickly or your desire has dropped, have your testosterone measured in Pasadena: testosterone and urine tests with a free medical consultation for $79, instead of $220.",
     includes: [
       "Examen de testosterona",
       "Examen de orina",

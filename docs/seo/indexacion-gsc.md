@@ -15,6 +15,8 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 ## Tanda 85 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
+- [ ] https://www.clinicamedicamichoacana.com/blog/vacuna-gripe-dudas-mitos-comunes  — post nuevo 2026-12-25 (blog semanal)
+- [ ] https://www.clinicamedicamichoacana.com/en/blog/vacuna-gripe-dudas-mitos-comunes  — post nuevo 2026-12-25 (blog semanal)
 - [ ] https://www.clinicamedicamichoacana.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/  — cambiada 2026-12-25
@@ -23,8 +25,6 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/services/tiroides  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/services/ginecologia  — cambiada 2026-12-25
 
 ## Tanda 86 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
 
@@ -45,6 +45,11 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/services/examen-alcohol-drogas  — cambiada 2026-12-24
 - [ ] https://www.clinicamedicamichoacana.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
 - [ ] https://www.clinicamedicamichoacana.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-24
+
+## Tanda 91 — cambios del 2026-12-25 (devueltas de la tanda enviada hoy por el post del blog semanal)
+
+- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
+- [ ] https://www.clinicamedicamichoacana.com/en/services/ginecologia  — cambiada 2026-12-25
 
 ## Tanda 88
 

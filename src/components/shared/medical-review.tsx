@@ -46,8 +46,8 @@ export function MedicalReview({
         {en ? "Last reviewed " : "Última revisión: "}
         <time dateTime={reviewed}>{fmt(reviewed)}</time>.{" "}
         {en
-          ? "This page is general information and does not replace a medical visit."
-          : "Esta página es información general y no sustituye una consulta médica."}
+          ? "General information from Nueva Salud Michoacana; it does not replace a medical visit."
+          : "Información general de Nueva Salud Michoacana; no sustituye una consulta médica."}
       </p>
     </aside>
   );

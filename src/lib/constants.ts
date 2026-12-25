@@ -387,9 +387,9 @@ export const SERVICES: Service[] = [
     shortDescriptionEn:
       "Testing and management of diabetes, high blood pressure and dyslipidemia (cholesterol and triglycerides), with close follow-up.",
     description:
-      "Control de diabetes, hipertensión y dislipidemias en Pasadena, TX. Laboratorio y seguimiento en español, con precios accesibles.",
+      "Control de diabetes, hipertensión y dislipidemias en Spencer Hwy, Pasadena. Laboratorio y seguimiento. Solo llega; no ocupas cita.",
     descriptionEn:
-      "Diabetes, hypertension and dyslipidemia management in Pasadena, TX. Lab work and follow-up in Spanish, with affordable pricing.",
+      "Diabetes, hypertension and dyslipidemia management on Spencer Hwy, Pasadena. Lab work and follow-up. Just show up; no appointment necessary.",
     keywords: [
       "control de diabetes pasadena",
       "doctor diabetes español pasadena",
@@ -473,9 +473,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Diagnosis and treatment of thyroid conditions (hypothyroidism and hyperthyroidism) with follow-up in Spanish.",
     description:
-      "Exámenes y tratamiento de la tiroides en Pasadena, TX. Pruebas de laboratorio y control en español, con precios accesibles.",
+      "Exámenes y tratamiento de la tiroides en Spencer Hwy, Pasadena. Pruebas de laboratorio y control. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Thyroid testing and treatment in Pasadena, TX. Lab tests and follow-up in Spanish, with affordable pricing.",
+      "Thyroid testing and treatment on Spencer Hwy, Pasadena. Lab tests and follow-up. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "tiroides pasadena",
       "examen de tiroides pasadena",
@@ -567,9 +567,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Evaluation and treatment of seasonal, respiratory and skin allergies, with care in Spanish.",
     description:
-      "Exámenes y tratamiento de alergias en Pasadena, TX. Diagnóstico y manejo en español, con precios accesibles.",
+      "Exámenes y tratamiento de alergias en Spencer Hwy, Pasadena. Diagnóstico y manejo.",
     descriptionEn:
-      "Allergy testing and treatment in Pasadena, TX. Diagnosis and management in Spanish, with affordable pricing.",
+      "Allergy testing and treatment on Spencer Hwy, Pasadena. Diagnosis and management.",
     keywords: [
       "alergias pasadena",
       "tratamiento de alergias pasadena",
@@ -661,9 +661,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Influenza (flu) and COVID detection testing, plus treatment of flu, cough and respiratory illnesses.",
     description:
-      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Pasadena, TX. Sin cita previa, en español.",
+      "Pruebas de flu y COVID y tratamiento de enfermedades respiratorias en Spencer Hwy, Pasadena. Sin cita previa. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Flu and COVID testing and respiratory illness treatment in Pasadena, TX. Walk-ins welcome, in Spanish.",
+      "Flu and COVID testing and respiratory illness treatment on Spencer Hwy, Pasadena. Walk-ins welcome. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "prueba de covid pasadena",
       "prueba de flu pasadena",
@@ -755,9 +755,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Physical exams for school and sports, fast and with the forms completed.",
     description:
-      "Chequeos físicos escolares y deportivos en Pasadena, TX. Rápidos, en español y con precios accesibles.",
+      "Chequeos físicos escolares y deportivos en Spencer Hwy, Pasadena. Rápidos. Solo llega; no ocupas cita.",
     descriptionEn:
-      "School and sports physical exams in Pasadena, TX. Fast, in Spanish, with affordable pricing.",
+      "School and sports physical exams on Spencer Hwy, Pasadena. Fast. Just show up; no appointment necessary.",
     keywords: [
       "examen fisico escolar pasadena",
       "physical para la escuela pasadena",
@@ -852,7 +852,7 @@ ${AREAS_EN}`,
     description:
       "Clínica para la mujer en Pasadena, TX: papanicolaou, ultrasonido pélvico, cultivos e inyección anticonceptiva. Consulta inicial gratis y en español.",
     descriptionEn:
-      "Women's clinic in Pasadena, TX: Pap smear, pelvic ultrasound, cultures and the birth control shot. Free initial consultation, in Spanish.",
+      "Women's clinic on Spencer Hwy, Pasadena: Pap smear, pelvic ultrasound, cultures and the birth control shot. Free initial consultation.",
     keywords: [
       "clinica para la mujer pasadena",
       "ginecologia cerca de mi pasadena",
@@ -987,9 +987,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Reliable pregnancy tests and guidance on your next steps, in Spanish.",
     description:
-      "Examen y diagnóstico de embarazo en Pasadena, TX. Pruebas confiables y orientación en español, con precios accesibles.",
+      "Examen y diagnóstico de embarazo en Spencer Hwy, Pasadena. Pruebas confiables y orientación. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Pregnancy testing and confirmation in Pasadena, TX. Reliable tests and guidance in Spanish, with affordable pricing.",
+      "Pregnancy testing and confirmation on Spencer Hwy, Pasadena. Reliable tests and guidance. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "prueba de embarazo pasadena",
       "examen de embarazo pasadena",
@@ -1089,9 +1089,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Guidance and contraceptive methods (pills, injection and more) to decide with clear information, in Spanish.",
     description:
-      "Tratamientos anticonceptivos en Pasadena, TX: orientación, pastillas e inyección. En español, con precios accesibles.",
+      "Tratamientos anticonceptivos en Spencer Hwy, Pasadena: orientación, pastillas e inyección. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Contraceptive methods in Pasadena, TX: guidance, pills and injection. In Spanish, with affordable pricing.",
+      "Contraceptive methods on Spencer Hwy, Pasadena: guidance, pills and injection. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "anticonceptivos pasadena",
       "metodos anticonceptivos pasadena",
@@ -1183,9 +1183,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Safe removal of subdermal arm contraceptive implants by trained staff.",
     description:
-      "Extracción de implantes subdérmicos en Pasadena, TX, procedimiento seguro y en español. Con precios accesibles.",
+      "Extracción de implantes subdérmicos en Spencer Hwy, Pasadena, procedimiento seguro. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Subdermal implant removal in Pasadena, TX, a safe procedure in Spanish. With affordable pricing.",
+      "Subdermal implant removal on Spencer Hwy, Pasadena, a safe procedure. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "extraccion de implante subdermico pasadena",
       "quitar implante del brazo pasadena",
@@ -1278,9 +1278,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Men's health exams: prostate antigen (PSA), testosterone and general checkup, in Spanish.",
     description:
-      "Exámenes del hombre en Pasadena, TX: antígeno prostático (PSA) y perfil hormonal. Laboratorio y atención en español, con precios accesibles.",
+      "Exámenes del hombre en Spencer Hwy, Pasadena: antígeno prostático (PSA) y perfil hormonal. Laboratorio y atención.",
     descriptionEn:
-      "Men's health exams in Pasadena, TX: prostate antigen (PSA) and hormone panel. Lab work and care in Spanish, with affordable pricing.",
+      "Men's health exams on Spencer Hwy, Pasadena: prostate antigen (PSA) and hormone panel. Lab work and care.",
     keywords: [
       "examen del hombre pasadena",
       "prueba psa pasadena",
@@ -1373,9 +1373,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Complete blood work with fast results and results explained in Spanish, no appointment needed.",
     description:
-      "Análisis y exámenes de sangre en Pasadena, TX: biometría, química, glucosa, colesterol y más. Resultados en español, con precios accesibles.",
+      "Análisis y exámenes de sangre en Spencer Hwy, Pasadena: biometría, química, glucosa, colesterol y más. Resultados.",
     descriptionEn:
-      "Blood tests in Pasadena, TX: CBC, chemistry, glucose, cholesterol and more. Results in Spanish, with affordable pricing.",
+      "Blood tests on Spencer Hwy, Pasadena: CBC, chemistry, glucose, cholesterol and more. Results. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "examenes de sangre pasadena",
       "analisis de sangre pasadena",
@@ -1606,9 +1606,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Stool analysis to detect infections and digestive problems, in Spanish.",
     description:
-      "Exámenes de heces fecales en Pasadena, TX. Detección de parásitos e infecciones, en español, con precios accesibles.",
+      "Exámenes de heces fecales en Spencer Hwy, Pasadena. Detección de parásitos e infecciones.",
     descriptionEn:
-      "Stool tests in Pasadena, TX. Detection of parasites and infections, in Spanish, with affordable pricing.",
+      "Stool tests on Spencer Hwy, Pasadena. Detection of parasites and infections.",
     keywords: [
       "examen de heces pasadena",
       "analisis de heces fecales pasadena",
@@ -1700,9 +1700,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Rapid strep test for sore throat, with same-day result.",
     description:
-      "Prueba de estreptococo (strep test) en Pasadena, TX. Resultado rápido y tratamiento en español, con precios accesibles.",
+      "Prueba de estreptococo (strep test) en Spencer Hwy, Pasadena. Resultado rápido y tratamiento. Solo llega; no ocupas cita.",
     descriptionEn:
-      "Strep test in Pasadena, TX. Fast result and treatment in Spanish, with affordable pricing.",
+      "Strep test on Spencer Hwy, Pasadena. Fast result and treatment. Just show up; no appointment necessary.",
     keywords: [
       "prueba de estreptococo pasadena",
       "strep test pasadena",
@@ -1794,9 +1794,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Tuberculosis (PPD) test for work, school or paperwork, with reading in Spanish.",
     description:
-      "Examen de tuberculosis (TB/PPD) en Pasadena, TX. Para trabajo y escuela, en español, con precios accesibles.",
+      "Examen de tuberculosis (TB/PPD) en Spencer Hwy, Pasadena. Para trabajo y escuela.",
     descriptionEn:
-      "Tuberculosis (TB/PPD) test in Pasadena, TX. For work and school, in Spanish, with affordable pricing.",
+      "Tuberculosis (TB/PPD) test on Spencer Hwy, Pasadena. For work and school.",
     keywords: [
       "examen de tuberculosis pasadena",
       "prueba ppd pasadena",
@@ -1888,9 +1888,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Confidential, judgment-free sexually transmitted disease testing, with treatment.",
     description:
-      "Pruebas de ETS/STD confidenciales en Pasadena, TX. Resultados y tratamiento en español, con precios accesibles.",
+      "Pruebas de ETS/STD confidenciales en Spencer Hwy, Pasadena. Resultados y tratamiento. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Confidential STD testing in Pasadena, TX. Results and treatment in Spanish, with affordable pricing.",
+      "Confidential STD testing on Spencer Hwy, Pasadena. Results and treatment. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "prueba std pasadena",
       "examen de transmision sexual pasadena",
@@ -1982,9 +1982,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Alcohol and drug testing for work and paperwork, fast and with documentation.",
     description:
-      "Exámenes de alcohol y drogas en Pasadena, TX. Para empleo y trámites, en español, con precios accesibles.",
+      "Exámenes de alcohol y drogas en Spencer Hwy, Pasadena. Para empleo y trámites. Solo llega; no ocupas cita.",
     descriptionEn:
-      "Alcohol and drug testing in Pasadena, TX. For employment and paperwork, in Spanish, with affordable pricing.",
+      "Alcohol and drug testing on Spencer Hwy, Pasadena. For employment and paperwork. Just show up; no appointment necessary.",
     keywords: [
       "examen de drogas pasadena",
       "prueba de alcohol y drogas pasadena",
@@ -2084,9 +2084,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Fast, painless electrocardiogram (EKG) to evaluate your heart health, in Spanish.",
     description:
-      "Electrocardiograma EKG en Pasadena, TX, rápido y sin dolor. Resultados y atención en español, con precios accesibles.",
+      "Electrocardiograma EKG en Spencer Hwy, Pasadena, rápido y sin dolor. Resultados y atención. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Electrocardiogram EKG in Pasadena, TX, fast and painless. Results and care in Spanish, with affordable pricing.",
+      "Electrocardiogram EKG on Spencer Hwy, Pasadena, fast and painless. Results and care. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "electrocardiograma pasadena",
       "ekg pasadena español",
@@ -2178,9 +2178,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Diagnostic and pregnancy ultrasounds with modern equipment and care in Spanish.",
     description:
-      "Ultrasonido y ecografía en Pasadena, TX: abdominal, pélvico y de embarazo. En español, con precios accesibles.",
+      "Ultrasonido y ecografía en Spencer Hwy, Pasadena: abdominal, pélvico y de embarazo. Solo llega; no ocupas cita.",
     descriptionEn:
-      "Ultrasound and sonography in Pasadena, TX: abdominal, pelvic and pregnancy. In Spanish, with affordable pricing.",
+      "Ultrasound and sonography on Spencer Hwy, Pasadena: abdominal, pelvic and pregnancy. Just show up; no appointment necessary.",
     keywords: [
       "ultrasonido pasadena",
       "ecografia pasadena español",
@@ -2375,9 +2375,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Immigration medical exam with a USCIS-authorized physician and the sealed Form I-693.",
     description:
-      "Examen médico de inmigración I-693 en Pasadena, TX con médico autorizado por USCIS. Vacunas y formulario sellado.",
+      "Examen médico de inmigración I-693 en Spencer Hwy, Pasadena con médico autorizado por USCIS. Vacunas y formulario sellado.",
     descriptionEn:
-      "I-693 immigration medical exam in Pasadena, TX with a USCIS-authorized physician. Vaccines and sealed form.",
+      "I-693 immigration medical exam on Spencer Hwy, Pasadena with a USCIS-authorized physician. Vaccines and sealed form.",
     keywords: [
       "examen de inmigracion pasadena",
       "examen medico i-693 pasadena",
@@ -2477,9 +2477,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Influenza (flu) vaccine and tetanus toxoid, administered by medical staff, in Spanish.",
     description:
-      "Vacunas de flu y toxoide tetánico en Pasadena, TX. Aplicación por personal médico en español, con precios accesibles.",
+      "Vacunas de flu y toxoide tetánico en Spencer Hwy, Pasadena. Aplicación por personal médico.",
     descriptionEn:
-      "Flu and tetanus vaccines in Pasadena, TX. Administered by medical staff in Spanish, with affordable pricing.",
+      "Flu and tetanus vaccines on Spencer Hwy, Pasadena. Administered by medical staff.",
     keywords: [
       "vacuna de la flu pasadena",
       "vacuna contra la influenza pasadena",
@@ -2571,9 +2571,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Intravenous vitamin B12 drip, administered by medical staff.",
     description:
-      "Suero de vitamina B12 (terapia IV) en Pasadena, TX. En español, con precios accesibles.",
+      "Suero de vitamina B12 (terapia IV) en Spencer Hwy, Pasadena. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Vitamin B12 IV therapy in Pasadena, TX. In Spanish, with affordable pricing.",
+      "Vitamin B12 IV therapy on Spencer Hwy, Pasadena. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "sueros vitaminados pasadena",
       "terapia iv pasadena",
@@ -2657,9 +2657,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Sutures (stitches) to close wounds safely, walk-ins welcome and in Spanish.",
     description:
-      "Suturas de heridas en Pasadena, TX. Cierre de cortes y heridas en español, con precios accesibles.",
+      "Suturas de heridas en Spencer Hwy, Pasadena. Cierre de cortes y heridas. Solo llega; no ocupas cita.",
     descriptionEn:
-      "Wound suturing in Pasadena, TX. Closing cuts and wounds in Spanish, with affordable pricing.",
+      "Wound suturing on Spencer Hwy, Pasadena. Closing cuts and wounds. Just show up; no appointment necessary.",
     keywords: [
       "suturas pasadena",
       "puntos para herida pasadena",
@@ -2751,9 +2751,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Cleaning, wound care and dressing changes for proper healing, in Spanish.",
     description:
-      "Cura y curación de heridas en Pasadena, TX. Limpieza y vendajes en español, con precios accesibles.",
+      "Cura y curación de heridas en Spencer Hwy, Pasadena. Limpieza y vendajes. Solo llega; no ocupas cita.",
     descriptionEn:
-      "Wound care in Pasadena, TX. Cleaning and dressings in Spanish, with affordable pricing.",
+      "Wound care on Spencer Hwy, Pasadena. Cleaning and dressings. Just show up; no appointment necessary.",
     keywords: [
       "curacion de heridas pasadena",
       "cura de heridas pasadena",
@@ -2845,9 +2845,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Minor outpatient surgical procedures (moles, cysts, lipomas) with local anesthesia.",
     description:
-      "Cirugías menores en Pasadena, TX: lunares, quistes y lipomas. Procedimiento ambulatorio en español, con precios accesibles.",
+      "Cirugías menores en Spencer Hwy, Pasadena: lunares, quistes y lipomas. Procedimiento ambulatorio.",
     descriptionEn:
-      "Minor surgery in Pasadena, TX: moles, cysts and lipomas. Outpatient procedure in Spanish, with affordable pricing.",
+      "Minor surgery on Spencer Hwy, Pasadena: moles, cysts and lipomas. Outpatient procedure.",
     keywords: [
       "cirugia menor pasadena",
       "quitar lunar pasadena",
@@ -2947,9 +2947,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Drainage of abscesses and skin infections to relieve pain and promote healing.",
     description:
-      "Drenaje de abscesos en Pasadena, TX. Tratamiento de infecciones de piel en español, con precios accesibles.",
+      "Drenaje de abscesos en Spencer Hwy, Pasadena. Tratamiento de infecciones de piel. Solo llega; no ocupas cita.",
     descriptionEn:
-      "Abscess drainage in Pasadena, TX. Treatment of skin infections in Spanish, with affordable pricing.",
+      "Abscess drainage on Spencer Hwy, Pasadena. Treatment of skin infections. Just show up; no appointment necessary.",
     keywords: [
       "drenaje de absceso pasadena",
       "drenar absceso pasadena",
@@ -3041,9 +3041,9 @@ ${AREAS_EN}`,
     shortDescriptionEn:
       "Ingrown toenail treatment to relieve pain and prevent infection, in Spanish.",
     description:
-      "Extracción de uñas encarnadas en Pasadena, TX. Procedimiento con anestesia local en español, con precios accesibles.",
+      "Extracción de uñas encarnadas en Spencer Hwy, Pasadena. Procedimiento con anestesia local. Trato cercano en español y precios cómodos.",
     descriptionEn:
-      "Ingrown toenail removal in Pasadena, TX. Procedure with local anesthesia in Spanish, with affordable pricing.",
+      "Ingrown toenail removal on Spencer Hwy, Pasadena. Procedure with local anesthesia. Friendly care in Spanish and comfortable prices.",
     keywords: [
       "uña encarnada pasadena",
       "extraccion de uña encarnada pasadena",

@@ -7,27 +7,27 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-24; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 91 de 112 URLs del sitemap indexadas · 21 sin indexar (17 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar).
+**Estado (actualizado 2026-12-25; URL Inspection API, datos ANTIGUOS del 2026-12-21: antiguos (2026-12-21): --sin-fetch):** 91 de 112 URLs del sitemap indexadas · 21 sin indexar (17 rastreada sin indexar · 2 desconocida · 2 descubierta sin indexar).
 
 **Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 8 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 14 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
 <!-- /tandas:auto -->
 
-## Tanda 85 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)
+## Tanda 85 — cambios del 2026-12-25 (Texto propio de la promoción de chequeos de año nuevo)  📨 ENVIADA 25/12/2026
 
 - [ ] https://www.clinicamedicamichoacana.com/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/promociones  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en  — cambiada 2026-12-25
-
-## Tanda 86 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
-
 - [ ] https://www.clinicamedicamichoacana.com/en/services/condiciones-cronicas  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/tiroides  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/ginecologia  — cambiada 2026-12-25
+
+## Tanda 86 — cambios del 2026-12-25 (Textos de servicio con redacción propia)
+
 - [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-embarazo  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/anticonceptivos  — cambiada 2026-12-25
 - [ ] https://www.clinicamedicamichoacana.com/en/services/extraccion-implantes  — cambiada 2026-12-25

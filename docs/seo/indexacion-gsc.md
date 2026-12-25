@@ -63,7 +63,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 
 - [ ] https://www.clinicamedicamichoacana.com/en/promociones  — cambiada 2026-12-25
 
-## Tanda 100
+## Tanda 109
 
 - [ ] https://www.clinicamedicamichoacana.com/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-06-23 · indexada · pedida 2026-11-03 · 323 impr.
 - [ ] https://www.clinicamedicamichoacana.com/services/examen-fisico-escolar  — cambiada 2026-12-25 · rastreada 2026-09-17 · indexada · pedida 2026-10-13 · 57 impr.
@@ -76,7 +76,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/blog  — cambiada 2026-12-24 · rastreada 2026-09-04 · indexada · pedida 2026-12-03 · 16 impr.
 - [ ] https://www.clinicamedicamichoacana.com/services/drenaje-abscesos  — cambiada 2026-12-25 · rastreada 2026-06-24 · indexada · pedida 2026-09-27 · 15 impr.
 
-## Tanda 101
+## Tanda 110
 
 - [ ] https://www.clinicamedicamichoacana.com/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-07 · indexada · pedida 2026-09-27 · 15 impr.
 - [ ] https://www.clinicamedicamichoacana.com/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-06-23 · indexada · pedida 2026-09-27 · 13 impr.
@@ -89,7 +89,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-08-20 · indexada · pedida 2026-10-25 · 3 impr.
 - [ ] https://www.clinicamedicamichoacana.com/services/anticonceptivos  — cambiada 2026-12-25 · rastreada 2026-06-23 · indexada · pedida 2026-10-25 · 2 impr.
 
-## Tanda 102
+## Tanda 111
 
 - [ ] https://www.clinicamedicamichoacana.com/services/electrocardiograma  — cambiada 2026-12-25 · rastreada 2026-06-23 · indexada · pedida 2026-11-24 · 2 impr.
 - [ ] https://www.clinicamedicamichoacana.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-06-23 · indexada · pedida 2026-11-26 · 1 impr.
@@ -102,7 +102,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-10-06 · 17 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/farmacia  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-12-03 · 17 impr.
 
-## Tanda 103
+## Tanda 112
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/examenes-sangre  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-10-06 · 13 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-strep  — cambiada 2026-12-25 · sin datos de inspección · 7 impr.
@@ -115,7 +115,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · sin datos de inspección · 3 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/blog  — cambiada 2026-12-24 · sin datos de inspección · pedida 2026-12-03 · 2 impr.
 
-## Tanda 104
+## Tanda 113
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/infecciones-urinarias  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-11-14 · 2 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/ultrasonido  — cambiada 2026-12-25 · sin datos de inspección · pedida 2026-11-24 · 2 impr.
@@ -128,7 +128,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/services/unas-encarnadas  — cambiada 2026-12-25 · sin datos de inspección · 0 impr.
 - [ ] https://www.clinicamedicamichoacana.com/blog/chequeos-mujer-por-edad-20-30-40-50  — cambiada 2026-11-20 · sin datos de inspección · pedida 2026-11-21 · 0 impr.
 
-## Tanda 105
+## Tanda 114
 
 - [ ] https://www.clinicamedicamichoacana.com/blog/consulta-ninos-sin-seguro-que-preguntar  — cambiada 2026-11-06 · sin datos de inspección · pedida 2026-11-06 · 0 impr.
 - [ ] https://www.clinicamedicamichoacana.com/blog/dermatitis-contacto-cremas-detergentes-quimicos  — cambiada 2026-11-13 · sin datos de inspección · pedida 2026-11-14 · 0 impr.
@@ -141,7 +141,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/salud-mujer-pasadena-servicios-ginecologia  — cambiada 2026-10-23 · sin datos de inspección · pedida 2026-10-26 · 12 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/vitamina-b12-pasadena-beneficios-inyecciones  — cambiada 2026-11-02 · sin datos de inspección · pedida 2026-11-03 · 8 impr.
 
-## Tanda 106
+## Tanda 115
 
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/control-diabetes-pasadena-guia-pacientes  — cambiada 2026-09-22 · sin datos de inspección · pedida 2026-10-11 · 6 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-26 · 5 impr.
@@ -154,7 +154,7 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/revisar-el-corazon-sin-seguro-que-pedir  — cambiada 2026-10-30 · sin datos de inspección · pedida 2026-10-31 · 0 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/salud-hombre-pasadena-chequeos-preventivos  — cambiada 2026-10-28 · sin datos de inspección · pedida 2026-10-28 · 0 impr.
 
-## Tanda 107
+## Tanda 116
 
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/sangre-en-la-orina-hombre-causas-urgencia  — cambiada 2026-11-27 · sin datos de inspección · pedida 2026-11-28 · 0 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/ultrasonido-sin-seguro-que-preguntar-antes  — cambiada 2026-11-24 · sin datos de inspección · pedida 2026-11-26 · 0 impr.

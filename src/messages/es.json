@@ -55,7 +55,7 @@
   },
   "Services": {
     "eyebrow": "Nuestros servicios",
-    "title": "Un centro médico con todo lo que tu familia necesita",
+    "title": "Nueva Salud Michoacana: todo lo que tu familia necesita",
     "subtitle": "Una amplia variedad de servicios médicos con atención profesional en tu idioma, cerca de ti en Pasadena.",
     "cta": "Ver todos los servicios",
     "featured": "Destacado"
@@ -63,7 +63,7 @@
   "Gynecology": {
     "eyebrow": "Salud de la mujer",
     "title": "Consulta de Ginecología en español",
-    "body": "Cuidamos tu salud en cada etapa con atención ginecológica integral, con la privacidad y el respeto que mereces. Papanicolaou, chequeos y orientación, todo en tu idioma.",
+    "body": "Papanicolaou, chequeos y orientación en Nueva Salud Michoacana. Privacidad y respeto en cada etapa, en Spencer Hwy, Pasadena y en tu idioma.",
     "point1": "Papanicolaou y chequeo anual",
     "point2": "Planificación familiar y orientación",
     "point3": "Atención de infecciones y molestias",
@@ -81,7 +81,7 @@
   "Faq": {
     "eyebrow": "Preguntas frecuentes",
     "title": "Resolvemos tus dudas",
-    "subtitle": "Lo que más nos preguntan antes de la primera visita."
+    "subtitle": "Lo que más preguntan en Nueva Salud Michoacana antes de venir."
   },
   "Location": {
     "eyebrow": "Visítanos",
@@ -99,7 +99,7 @@
   "Contact": {
     "eyebrow": "Contáctanos",
     "title": "Agenda tu visita o pide información",
-    "subtitle": "Déjanos tus datos y te contactamos lo antes posible. También puedes llamarnos directamente.",
+    "subtitle": "Escribe a Nueva Salud Michoacana y te respondemos pronto; o llámanos directo.",
     "nameLabel": "Nombre completo",
     "namePlaceholder": "Tu nombre",
     "phoneLabel": "Teléfono",
@@ -128,7 +128,7 @@
   "BlogPreview": {
     "eyebrow": "Desde el blog",
     "title": "Guías de salud para la comunidad hispana",
-    "subtitle": "Información clara sobre tu salud y los servicios de la clínica.",
+    "subtitle": "Salud explicada sin rodeos por Nueva Salud Michoacana.",
     "cta": "Ver todo el blog"
   },
   "Footer": {
@@ -141,7 +141,7 @@
     "privacy": "Política de privacidad",
     "rights": "Todos los derechos reservados.",
     "developedBy": "Desarrollado por",
-    "disclaimer": "La información de este sitio es educativa y no sustituye una consulta médica."
+    "disclaimer": "El contenido de Nueva Salud Michoacana es educativo; no reemplaza la consulta médica."
   },
   "Floating": {
     "call": "Llamar",
@@ -151,7 +151,7 @@
   },
   "ServicesPage": {
     "title": "Servicios médicos de tu clínica hispana en Pasadena, TX",
-    "subtitle": "Atención profesional en español, con precios accesibles y sin cita previa.",
+    "subtitle": "Servicios de Nueva Salud Michoacana en Spencer Hwy, Pasadena: en español, sin cita, a buen precio.",
     "filterAll": "Todos",
     "filtersLabel": "Filtrar por categoría",
     "resultsEmpty": "No hay servicios en esta categoría."
@@ -159,7 +159,7 @@
   "ServiceDetail": {
     "backToServices": "Volver a servicios",
     "ctaTitle": "¿Listo para tu cita?",
-    "ctaBody": "Llámanos o escríbenos. Te atendemos en español, con precios accesibles.",
+    "ctaBody": "Llama o escribe a Nueva Salud Michoacana: español y buen precio en Spencer Hwy, Pasadena.",
     "ctaCall": "Llamar ahora",
     "ctaContact": "Solicitar información",
     "faqTitle": "Preguntas frecuentes",
@@ -197,7 +197,7 @@
   "MensHealth": {
     "eyebrow": "Salud del hombre",
     "title": "Exámenes del Hombre en español",
-    "body": "Cuidamos tu salud con exámenes clave para el hombre: antígeno prostático (PSA), testosterona y chequeo general, con resultados explicados en tu idioma.",
+    "body": "PSA, testosterona y chequeo general en Nueva Salud Michoacana. Resultados explicados en tu idioma, en Spencer Hwy, Pasadena.",
     "cta": "Conocer el servicio",
     "cond1": "Antígeno prostático (PSA)",
     "cond2": "Nivel de testosterona",

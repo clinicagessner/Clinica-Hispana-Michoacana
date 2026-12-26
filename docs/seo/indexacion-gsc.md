@@ -14,18 +14,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 2 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 86 — cambios del 2026-12-25 (Textos de servicio con redacción propia)  📨 ENVIADA 26/12/2026
+## Tanda 86 — cambios del 2026-12-25 (Textos de servicio con redacción propia)  📨 ENVIADA 26/12/2026  ✅ PEDIDA 26/12/2026
 
-- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-embarazo  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/services/anticonceptivos  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/services/extraccion-implantes  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/services/salud-hombre  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/blog/vitamina-b12-pasadena-beneficios-inyecciones  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/services/extraccion-implantes  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/en/services/prueba-embarazo  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/en/services/anticonceptivos  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/en/services/extraccion-implantes  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/en/services/salud-hombre  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/blog/vitamina-b12-pasadena-beneficios-inyecciones  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/blog/examen-dot-cdl-camioneros-pasadena  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/blog/medicos-autorizados-uscis-pasadena-civil-surgeon  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/services/extraccion-implantes  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/en/blog/laboratorio-clinico-pasadena-analisis-sangre  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/en/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-24
 
 ## Tanda 87 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)
 

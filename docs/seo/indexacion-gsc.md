@@ -14,18 +14,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-08).
 <!-- /tandas:auto -->
 
-## Tanda 87 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 27/12/2026
+## Tanda 87 — cambios del 2026-12-24 (títulos y metas propios, FAQ de portada y textos por orden de Randy)  📨 ENVIADA 27/12/2026  ✅ PEDIDA 27/12/2026
 
-- [ ] https://www.clinicamedicamichoacana.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/services/examen-alcohol-drogas  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-24
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/services/ginecologia  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-12-26
-- [ ] https://www.clinicamedicamichoacana.com/en/services/condiciones-cronicas  — cambiada 2026-12-26
-- [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-26
-- [ ] https://www.clinicamedicamichoacana.com/en/services/tiroides  — cambiada 2026-12-26
+- [x] https://www.clinicamedicamichoacana.com/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/services/examen-alcohol-drogas  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/services/enfermedades-respiratorias  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/blog/guia-examen-medico-inmigracion-i693-pasadena  — cambiada 2026-12-24
+- [x] https://www.clinicamedicamichoacana.com/en/services/examen-fisico-escolar  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/en/services/ginecologia  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/en/services/alergias  — cambiada 2026-12-26
+- [x] https://www.clinicamedicamichoacana.com/en/services/condiciones-cronicas  — cambiada 2026-12-26
+- [x] https://www.clinicamedicamichoacana.com/en/services/enfermedades-respiratorias  — cambiada 2026-12-26
+- [x] https://www.clinicamedicamichoacana.com/en/services/tiroides  — cambiada 2026-12-26
 
 ## Tanda 92 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)
 

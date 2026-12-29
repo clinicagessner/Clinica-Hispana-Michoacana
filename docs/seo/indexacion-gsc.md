@@ -14,18 +14,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-09).
 <!-- /tandas:auto -->
 
-## Tanda 92 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)  📨 ENVIADA 28/12/2026
+## Tanda 92 — cambios del 2026-12-26 (devueltas por error de GSC el 25/12)  📨 ENVIADA 28/12/2026  ✅ PEDIDA 28/12/2026
 
-- [ ] https://www.clinicamedicamichoacana.com/promociones  — cambiada 2026-12-26
-- [ ] https://www.clinicamedicamichoacana.com/walk-in  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/walk-in  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/services  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/en/services  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/services/examen-dot  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/services/examenes-sangre  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/services/salud-hombre  — cambiada 2026-12-25
-- [ ] https://www.clinicamedicamichoacana.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · pedida 2026-09-25 · 149 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-26 · 109 impr.
+- [x] https://www.clinicamedicamichoacana.com/promociones  — cambiada 2026-12-26
+- [x] https://www.clinicamedicamichoacana.com/walk-in  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/en/walk-in  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/services  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/en/services  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/services/examen-dot  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/services/examenes-sangre  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/services/salud-hombre  — cambiada 2026-12-25
+- [x] https://www.clinicamedicamichoacana.com/services/tiroides  — cambiada 2026-12-25 · rastreada 2026-12-06 · indexada · pedida 2026-09-25 · 149 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-11-26 · 109 impr.
 
 ## Tanda 94
 

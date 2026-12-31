@@ -14,18 +14,18 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-09).
 <!-- /tandas:auto -->
 
-## Tanda 94  📨 ENVIADA 31/12/2026
+## Tanda 94  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
 
-- [ ] https://www.clinicamedicamichoacana.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-09-30 · 9 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-10-25 · 6 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-09-13 · indexada · pedida 2026-11-24 · 6 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/suturas-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-09-27 · 5 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 4 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-17 · indexada · pedida 2026-11-28 · 4 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-03 · 3 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-27 · 2 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/electrocardiograma  — cambiada 2026-12-25 · desconocida · pedida 2026-11-24 · 0 impr.
-- [ ] https://www.clinicamedicamichoacana.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-14 · 0 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-09-30 · 9 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-10-25 · 6 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-09-13 · indexada · pedida 2026-11-24 · 6 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/suturas-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-09-27 · 5 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 4 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-17 · indexada · pedida 2026-11-28 · 4 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-03 · 3 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-27 · 2 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/electrocardiograma  — cambiada 2026-12-25 · desconocida · pedida 2026-11-24 · 0 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-14 · 0 impr.
 
 ## Tanda 95
 

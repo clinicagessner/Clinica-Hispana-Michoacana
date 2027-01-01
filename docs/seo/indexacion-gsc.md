@@ -7,30 +7,16 @@ Propiedad: **prefijo de URL** `https://www.clinicamedicamichoacana.com/` (no de 
 Límite de Google: **10 peticiones de indexación al día** por propiedad.
 
 <!-- tandas:auto -->
-**Estado (actualizado 2026-12-31; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 93 de 114 URLs del sitemap indexadas · 21 sin indexar (8 descubierta sin indexar · 7 rastreada sin indexar · 6 desconocida).
+**Estado (actualizado 2027-01-01; URL Inspection API, datos ANTIGUOS del 2026-12-28: antiguos (2026-12-28): --sin-fetch):** 93 de 114 URLs del sitemap indexadas · 21 sin indexar (8 descubierta sin indexar · 7 rastreada sin indexar · 6 desconocida).
 
-**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 31 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
+**Orden** (`playbook/toolkit/indexacion-tandas.py`): primero las 21 páginas cambiadas en git después del último rastreo de Google y no pedidas desde el cambio; después las 0 no indexadas no pedidas en los últimos 14 días.
 Español antes que inglés y, a igualdad, más impresiones primero. Las indexadas sin cambios no entran; las tandas fijas (`📨 ENVIADA`, "cambios del …") van primero tal cual y las `✅ PEDIDA` pasan al historial.
-4 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-09).
+10 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-09).
 <!-- /tandas:auto -->
 
-## Tanda 94  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
-
-- [x] https://www.clinicamedicamichoacana.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-09-30 · 9 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-10-25 · 6 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-09-13 · indexada · pedida 2026-11-24 · 6 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/suturas-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-09-27 · 5 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 4 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-17 · indexada · pedida 2026-11-28 · 4 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-03 · 3 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-27 · 2 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/electrocardiograma  — cambiada 2026-12-25 · desconocida · pedida 2026-11-24 · 0 impr.
-- [x] https://www.clinicamedicamichoacana.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-14 · 0 impr.
-
-## Tanda 95
+## Tanda 95  📨 ENVIADA 01/01/2027
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-28 · indexada · 24 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 13 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · pedida 2026-11-28 · 8 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-12-03 · 8 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-09-23 · indexada · 7 impr.
@@ -39,10 +25,14 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 - [ ] https://www.clinicamedicamichoacana.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-10-10 · indexada · 5 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-06 · 4 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/examenes-sangre  — cambiada 2026-12-25 · rastreada 2026-08-03 · rastreada sin indexar · pedida 2026-10-06 · 4 impr.
+- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-08-03 · rastreada sin indexar · 4 impr.
+
+## Tanda 98
+
+- [ ] https://www.clinicamedicamichoacana.com/en/blog  — cambiada 2026-12-24 · rastreada 2026-12-03 · indexada · pedida 2026-12-03 · 13 impr.
 
 ## Tanda 96
 
-- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-08-03 · rastreada sin indexar · 4 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/vacunas  — cambiada 2026-12-25 · desconocida · pedida 2026-10-11 · 4 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/blog/atencion-medica-sin-seguro-pasadena  — cambiada 2026-09-23 · rastreada 2026-09-17 · indexada · 3 impr.
 - [ ] https://www.clinicamedicamichoacana.com/en/services/cirugias-menores  — cambiada 2026-12-25 · rastreada 2026-08-03 · rastreada sin indexar · pedida 2026-10-11 · 3 impr.
@@ -431,3 +421,16 @@ Bing no necesita esto: se le avisa con IndexNow, que ya está operativo.
 - [x] https://www.clinicamedicamichoacana.com/services/vacunas  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-09-30 · 13 impr.
 - [x] https://www.clinicamedicamichoacana.com/services/prueba-tuberculosis  — cambiada 2026-12-25 · rastreada 2026-09-22 · indexada · pedida 2026-09-25 · 12 impr.
 - [x] https://www.clinicamedicamichoacana.com/services/condiciones-cronicas  — cambiada 2026-12-25 · rastreada 2026-11-02 · indexada · pedida 2026-09-25 · 9 impr.
+
+## Tanda 94  📨 ENVIADA 31/12/2026  ✅ PEDIDA 31/12/2026
+
+- [x] https://www.clinicamedicamichoacana.com/services/unas-encarnadas  — cambiada 2026-12-25 · rastreada 2026-12-04 · indexada · pedida 2026-09-30 · 9 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/prueba-embarazo  — cambiada 2026-12-25 · rastreada 2026-12-23 · indexada · pedida 2026-10-25 · 6 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/ultrasonido  — cambiada 2026-12-25 · rastreada 2026-09-13 · indexada · pedida 2026-11-24 · 6 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/suturas-heridas  — cambiada 2026-12-25 · desconocida · pedida 2026-09-27 · 5 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/anticonceptivos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-25 · 4 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-17 · indexada · pedida 2026-11-28 · 4 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/sueros-vitaminados  — cambiada 2026-12-25 · rastreada 2026-06-23 · rastreada sin indexar · pedida 2026-11-03 · 3 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/drenaje-abscesos  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-09-27 · 2 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/electrocardiograma  — cambiada 2026-12-25 · desconocida · pedida 2026-11-24 · 0 impr.
+- [x] https://www.clinicamedicamichoacana.com/services/infecciones-urinarias  — cambiada 2026-12-25 · desconocida · pedida 2026-11-14 · 0 impr.

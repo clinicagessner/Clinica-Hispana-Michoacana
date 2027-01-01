@@ -14,22 +14,29 @@ Español antes que inglés y, a igualdad, más impresiones primero. Las indexada
 10 no indexadas pedidas hace menos de 14 días quedan fuera hasta que se cumpla el plazo (la primera vuelve el 2027-01-09).
 <!-- /tandas:auto -->
 
-## Tanda 95  📨 ENVIADA 01/01/2027
+## Tanda 95  📨 ENVIADA 01/01/2027  ✅ PEDIDA 01/01/2027
 
-- [ ] https://www.clinicamedicamichoacana.com/blog/ojos-secos-calefaccion-invierno-pantallas-cuando-consultar  — post nuevo 2027-01-01 (blog semanal)
-- [ ] https://www.clinicamedicamichoacana.com/en/blog/ojos-secos-calefaccion-invierno-pantallas-cuando-consultar  — post nuevo 2027-01-01 (blog semanal)
-- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-28 · indexada · 24 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · pedida 2026-11-28 · 8 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-12-03 · 8 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-09-23 · indexada · 7 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · pedida 2026-12-03 · 7 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-09-18 · indexada · pedida 2026-10-11 · 6 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-10-10 · indexada · 5 impr.
-- [ ] https://www.clinicamedicamichoacana.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-06 · 4 impr.
+- [x] https://www.clinicamedicamichoacana.com/blog/ojos-secos-calefaccion-invierno-pantallas-cuando-consultar  — post nuevo 2027-01-01 (blog semanal)
+- [x] https://www.clinicamedicamichoacana.com/en/blog/ojos-secos-calefaccion-invierno-pantallas-cuando-consultar  — post nuevo 2027-01-01 (blog semanal)
+- [x] https://www.clinicamedicamichoacana.com/en/services/prueba-strep  — cambiada 2026-12-25 · rastreada 2026-09-28 · indexada · 24 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/services/examenes-inmigracion  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · pedida 2026-11-28 · 8 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/services/farmacia  — cambiada 2026-12-25 · rastreada 2026-12-16 · indexada · pedida 2026-12-03 · 8 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/services/examen-alcohol-drogas  — cambiada 2026-12-25 · rastreada 2026-09-23 · indexada · 7 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/services/examen-dot  — cambiada 2026-12-25 · rastreada 2026-09-19 · indexada · pedida 2026-12-03 · 7 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/services/examen-heces  — cambiada 2026-12-25 · rastreada 2026-09-18 · indexada · pedida 2026-10-11 · 6 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/services/suturas-heridas  — cambiada 2026-12-25 · rastreada 2026-10-10 · indexada · 5 impr.
+- [x] https://www.clinicamedicamichoacana.com/en/services/enfermedades-transmision-sexual  — cambiada 2026-12-25 · descubierta sin indexar · pedida 2026-10-06 · 4 impr.
 ## Tanda 99 — cambios del 2027-01-01 (devueltas de la tanda enviada el 01/01 para dejar sitio al post nuevo)
 
 - [ ] https://www.clinicamedicamichoacana.com/en/services/examenes-sangre  — cambiada 2027-01-01
 - [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-tuberculosis  — cambiada 2027-01-01
+
+## Tanda 100 — cambios del 2027-01-02 (devueltas por error de GSC el 01/01)
+
+- [ ] https://www.clinicamedicamichoacana.com/en/services/examenes-inmigracion  — cambiada 2027-01-02
+- [ ] https://www.clinicamedicamichoacana.com/en/services/farmacia  — cambiada 2027-01-02
+- [ ] https://www.clinicamedicamichoacana.com/en/services/prueba-strep  — cambiada 2027-01-02
+- [ ] https://www.clinicamedicamichoacana.com/en/services/suturas-heridas  — cambiada 2027-01-02
 
 ## Tanda 98
 
